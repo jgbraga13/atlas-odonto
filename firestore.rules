@@ -1,0 +1,53 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Administrador: e-mail fixo E confirmado (link de verificação).
+    function isAdmin() {
+      return request.auth != null
+        && request.auth.token.email == 'joao.gbraga@hotmail.com'
+        && request.auth.token.email_verified == true;
+    }
+    function meuPerfil() {
+      return get(/databases/$(database)/documents/usuarios/$(request.auth.uid)).data;
+    }
+    // Pessoa cadastrada, liberada e que já trocou a senha inicial.
+    function isAtivo() {
+      return request.auth != null
+        && exists(/databases/$(database)/documents/usuarios/$(request.auth.uid))
+        && meuPerfil().ativo == true
+        && meuPerfil().trocarSenha == false;
+    }
+
+    match /usuarios/{uid} {
+      allow read: if isAdmin() || (request.auth != null && request.auth.uid == uid);
+      allow create, delete: if isAdmin();
+      // A própria pessoa só altera progresso, último acesso e a marcação de senha trocada.
+      allow update: if isAdmin() || (
+        request.auth != null && request.auth.uid == uid
+        && resource.data.ativo == true
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['revisados', 'ultimoAcesso', 'trocarSenha',
+             'srs', 'respostas', 'simulados', 'notas', 'destaques', 'favoritos', 'plano', 'ultimoResumo'])
+        && request.resource.data.trocarSenha == false
+        && request.resource.data.revisados is list
+        && request.resource.data.revisados.size() <= 200
+      );
+    }
+
+    // Pedidos de correção: o aluno cria (com o próprio uid); só o admin lê e altera.
+    match /correcoes/{id} {
+      allow create: if isAtivo() && request.resource.data.uid == request.auth.uid
+        && request.resource.data.texto is string && request.resource.data.texto.size() <= 2000;
+      allow read, update, delete: if isAdmin();
+    }
+
+    // Turmas e materiais enviados: só o admin.
+    match /turmas/{id} { allow read, write: if isAdmin(); }
+    match /materiais/{id} { allow read, write: if isAdmin(); }
+
+    match /conteudo/{docId} {
+      allow read: if isAdmin() || isAtivo();
+      allow write: if isAdmin();
+    }
+  }
+}

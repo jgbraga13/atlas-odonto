@@ -1,0 +1,5 @@
+node_modules/
+.firebase/
+*.log
+conteudo/atlas-conteudo.html
+conteudo/__pycache__/

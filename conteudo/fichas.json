@@ -1,0 +1,104 @@
+[
+ {
+  "id": "doses-anestesicos",
+  "titulo": "Doses máximas de anestésicos locais",
+  "tema": "anestesia",
+  "refs": [
+   {
+    "livro": "andrade-2014",
+    "cap": "Cap. 5, Tabela 5.2",
+    "pags": "36"
+   }
+  ],
+  "html": "<div class=\"tbl\"><table><thead><tr><th>Anestésico</th><th>mg/tubete</th><th>mg/kg</th><th>Máx.</th><th>Tubetes</th></tr></thead><tbody>\n<tr><td>Lidocaína 2%</td><td class=\"n\">36</td><td class=\"n\">4,4</td><td class=\"n\">300 mg</td><td class=\"n\">8,3</td></tr>\n<tr><td>Mepivacaína 2%</td><td class=\"n\">36</td><td class=\"n\">4,4</td><td class=\"n\">300 mg</td><td class=\"n\">8,3</td></tr>\n<tr><td>Mepivacaína 3%</td><td class=\"n\">54</td><td class=\"n\">4,4</td><td class=\"n\">300 mg</td><td class=\"n\">5,5</td></tr>\n<tr><td>Articaína 4%</td><td class=\"n\">72</td><td class=\"n\">7</td><td class=\"n\">500 mg</td><td class=\"n\">6,9</td></tr>\n<tr><td>Prilocaína 3%</td><td class=\"n\">54</td><td class=\"n\">6</td><td class=\"n\">400 mg</td><td class=\"n\">7,4</td></tr>\n<tr><td>Bupivacaína 0,5%</td><td class=\"n\">9</td><td class=\"n\">1,3</td><td class=\"n\">90 mg</td><td class=\"n\">10</td></tr></tbody></table></div>\n<p><strong>Fórmula:</strong> % × 10 × 1,8 = mg por tubete. Peso × mg/kg, respeitando o máximo absoluto.</p>"
+ },
+ {
+  "id": "epinefrina-especiais",
+  "titulo": "Epinefrina em cardiopatas, gestantes e tireoide",
+  "tema": "anestesia",
+  "refs": [
+   {
+    "livro": "andrade-2014",
+    "cap": "Cap. 18, Tabela 18.2",
+    "pags": "177-179"
+   },
+   {
+    "livro": "andrade-2014",
+    "cap": "Cap. 17",
+    "pags": "163-173"
+   },
+   {
+    "livro": "andrade-2014",
+    "cap": "Cap. 5",
+    "pags": "38"
+   }
+  ],
+  "html": "<ul><li><strong>Cardiopata controlado:</strong> máx. 0,04 mg de epinefrina por sessão = 2 tubetes de 1:100.000 ou 4 de 1:200.000. Evitar 1:50.000. Felipressina: até 3 tubetes.</li>\n<li><strong>PA acima de 160/100 mmHg:</strong> adiar eletivos; urgência com prilocaína/felipressina (2–3 tubetes), rápido e sob sedação.</li>\n<li><strong>Gestante:</strong> até 2 tubetes por sessão; preferir lidocaína 2% com epinefrina.</li>\n<li><strong>Hipertireoidismo controlado:</strong> até 2 tubetes com epinefrina. Não controlado: adiar.</li>\n<li><strong>Alergia a sulfito:</strong> prilocaína/felipressina ou mepivacaína 3%.</li></ul>\n<p>1 tubete de 1:100.000 = 0,018 mg; de 1:200.000 = 0,009 mg.</p>"
+ },
+ {
+  "id": "curetas-gracey",
+  "titulo": "Curetas Gracey",
+  "tema": "periodontia",
+  "refs": [
+   {
+    "livro": "carranza-12",
+    "cap": "Cap. 46 · Raspagem e alisamento radicular"
+   }
+  ],
+  "html": "<div class=\"tbl\"><table><thead><tr><th>Gracey</th><th>Uso</th></tr></thead><tbody>\n<tr><td class=\"n\">1-2 · 3-4</td><td>Anteriores</td></tr><tr><td class=\"n\">5-6</td><td>Anteriores e pré-molares</td></tr>\n<tr><td class=\"n\">7-8 · 9-10</td><td>Posteriores, V e L</td></tr><tr><td class=\"n\">11-12</td><td>Posteriores, mesial</td></tr><tr><td class=\"n\">13-14</td><td>Posteriores, distal</td></tr></tbody></table></div>\n<p>Inserção a 0° · trabalho entre 45° e 90° · terço inferior da lâmina adaptado · After Five: haste +3 mm · Mini Five: lâmina 50% menor.</p>"
+ },
+ {
+  "id": "furca-mobilidade",
+  "titulo": "Furca (Glickman) e mobilidade",
+  "tema": "periodontia",
+  "refs": [
+   {
+    "livro": "carranza-12",
+    "cap": "Cap. 62 · Furca"
+   },
+   {
+    "livro": "carranza-12",
+    "cap": "Cap. 29 · Diagnóstico clínico"
+   }
+  ],
+  "html": "<h4>Furca (Glickman)</h4><ul><li><strong>I:</strong> incipiente, sem componente horizontal.</li><li><strong>II:</strong> \"beco sem saída\", sonda não atravessa.</li><li><strong>III:</strong> sonda atravessa, entrada coberta por tecido mole.</li><li><strong>IV:</strong> túnel visível.</li></ul>\n<h4>Mobilidade</h4><ul><li><strong>I:</strong> ligeiramente maior que o normal.</li><li><strong>II:</strong> moderadamente maior.</li><li><strong>III:</strong> intensa, com deslocamento vertical.</li></ul>"
+ },
+ {
+  "id": "espaco-biologico",
+  "titulo": "Espaço biológico e sondagem",
+  "tema": "periodontia",
+  "refs": [
+   {
+    "livro": "carranza-12",
+    "cap": "Cap. 1 · Anatomia do periodonto"
+   },
+   {
+    "livro": "carranza-12",
+    "cap": "Cap. 67 · Inter-relações restauradoras"
+   },
+   {
+    "livro": "carranza-12",
+    "cap": "Cap. 29 · Diagnóstico clínico"
+   }
+  ],
+  "html": "<ul><li>Inserção conjuntiva ≈ 1,07 mm + epitélio juncional ≈ 0,97 mm = <strong>≈ 2 mm</strong>.</li><li>Sulco clínico normal: <strong>2–3 mm</strong> à sondagem.</li>\n<li>Violação: margem a <strong>≤ 2 mm do osso</strong> com inflamação persistente. Diagnóstico por sondagem óssea sob anestesia.</li>\n<li>PS: margem → fundo. NIC: JCE → fundo. Com recessão, NIC = PS + recessão.</li><li>Força de sondagem: ~30 g fica no epitélio juncional; ~50 g chega ao osso.</li></ul>"
+ },
+ {
+  "id": "analgesia-andrade",
+  "titulo": "Analgesia em odontologia (adulto)",
+  "tema": "farmacologia",
+  "refs": [
+   {
+    "livro": "andrade-2014",
+    "cap": "Cap. 6, Tabela 6.4",
+    "pags": "53"
+   },
+   {
+    "livro": "andrade-2014",
+    "cap": "Cap. 10",
+    "pags": "101-110"
+   }
+  ],
+  "html": "<div class=\"tbl\"><table><thead><tr><th>Fármaco</th><th>Dose</th><th>Intervalo</th></tr></thead><tbody>\n<tr><td>Dipirona</td><td class=\"n\">500 mg–1 g</td><td class=\"n\">4 h</td></tr><tr><td>Paracetamol</td><td class=\"n\">500–750 mg</td><td class=\"n\">6 h</td></tr>\n<tr><td>Ibuprofeno (analgésico)</td><td class=\"n\">200 mg</td><td class=\"n\">6 h</td></tr><tr><td>Paracetamol + codeína</td><td class=\"n\">500 + 30 mg</td><td class=\"n\">6 h</td></tr><tr><td>Tramadol</td><td class=\"n\">50 mg</td><td class=\"n\">8 h</td></tr></tbody></table></div>\n<p><strong>Cirurgias invasivas:</strong> dexametasona 4–8 mg 1 h antes; dipirona 1 g ao final e 500 mg a cada 4 h por 24 h; se a dor persistir, nimesulida 100 mg ou cetorolaco 10 mg SL a cada 12 h, máx. 48 h.</p>"
+ }
+]

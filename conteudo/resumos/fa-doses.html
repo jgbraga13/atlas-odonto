@@ -1,0 +1,220 @@
+<!--
+{
+ "titulo": "Doses máximas e cálculo de tubetes",
+ "tema": "anestesia",
+ "tipo": "Cálculo",
+ "nivel": 2,
+ "ordem": 2,
+ "assuntos": [
+  "dose máxima",
+  "anestésicos locais",
+  "epinefrina",
+  "gestantes",
+  "hipertensão"
+ ],
+ "refs": [
+  {
+   "livro": "andrade-2014",
+   "tipo": "fonte",
+   "cap": "Cap. 5 · Anestesia local (Tabela 5.2 e Quadro 5.1)",
+   "pags": "35-37"
+  },
+  {
+   "livro": "andrade-2014",
+   "tipo": "fonte",
+   "cap": "Cap. 18 · Doenças cardiovasculares (Tabela 18.2)",
+   "pags": "177-179"
+  },
+  {
+   "livro": "andrade-2014",
+   "tipo": "fonte",
+   "cap": "Cap. 17 · Gestantes e lactantes",
+   "pags": "163-173"
+  },
+  {
+   "livro": "malamed-2013",
+   "tipo": "consulta"
+  }
+ ],
+ "verificado": true,
+ "aviso": true,
+ "flashcards": [
+  [
+   "Quantos mg de sal há num tubete de solução a 2%?",
+   "36 mg (20 mg/mL × 1,8 mL)."
+  ],
+  [
+   "Dose máxima de lidocaína por kg e máximo absoluto (Andrade/ADA)?",
+   "4,4 mg/kg, até 300 mg (8,3 tubetes)."
+  ],
+  [
+   "Dose máxima da articaína?",
+   "7 mg/kg, até 500 mg (6,9 tubetes)."
+  ],
+  [
+   "Limite de epinefrina por sessão em cardiopata controlado?",
+   "0,04 mg: 2 tubetes de 1:100.000 ou 4 de 1:200.000."
+  ],
+  [
+   "Limite de tubetes em gestante?",
+   "2 tubetes por sessão."
+  ],
+  [
+   "Velocidade de injeção recomendada?",
+   "Cerca de 1 mL/min: ~90 s por tubete, após aspiração negativa."
+  ]
+ ],
+ "questoes": [
+  {
+   "q": "Criança de 20 kg, lidocaína 2% com epinefrina. Número máximo de tubetes:",
+   "o": [
+    "1,2",
+    "2,4",
+    "3,6",
+    "4,4"
+   ],
+   "c": 1,
+   "e": "20 × 4,4 = 88 mg ÷ 36 mg = 2,4 tubetes."
+  },
+  {
+   "q": "Adulto de 100 kg, lidocaína 2%. Máximo por sessão:",
+   "o": [
+    "12,2 tubetes",
+    "11 tubetes",
+    "8,3 tubetes",
+    "7,3 tubetes"
+   ],
+   "c": 2,
+   "e": "O peso daria 440 mg, mas o máximo absoluto é 300 mg = 8,3 tubetes."
+  },
+  {
+   "q": "Hipertenso controlado, articaína 4% com epinefrina 1:100.000. Limite pela epinefrina:",
+   "o": [
+    "1 tubete",
+    "2 tubetes",
+    "4 tubetes",
+    "6,9 tubetes"
+   ],
+   "c": 1,
+   "e": "0,04 mg ÷ 0,018 mg por tubete ≈ 2 tubetes."
+  }
+ ],
+ "prova": [
+  "mg por tubete = % × 10 × 1,8.",
+  "Em ASA I o limite é o sal; em cardiopata, a epinefrina (0,04 mg)."
+ ],
+ "comparar": [
+  {
+   "tema": "Dose máxima de lidocaína",
+   "a": {
+    "fonte": "ADA, adotada pelo Andrade (Tabela 5.2)",
+    "texto": "4,4 mg/kg, máximo absoluto de 300 mg (8,3 tubetes)."
+   },
+   "b": {
+    "fonte": "FDA, citado pelo Andrade",
+    "texto": "7 mg/kg e até 11 tubetes."
+   },
+   "nota": "O livro prefere a dose conservadora no consultório, onde o suporte para intercorrências é limitado."
+  }
+ ],
+ "procedimento": {
+  "titulo": "Calcular e aplicar a dose anestésica com segurança",
+  "instrumental": [
+   "Seringa carpule com refluxo",
+   "Agulha curta ou longa conforme a técnica",
+   "Tubetes do anestésico escolhido",
+   "Anestésico tópico",
+   "Ficha com peso e condição sistêmica do paciente"
+  ],
+  "checklist": [
+   "Peso do paciente anotado",
+   "Condição sistêmica avaliada (cardiopatia, gestação, tireoide, sulfito)",
+   "Pressão arterial aferida",
+   "Anestésico e vasoconstritor escolhidos"
+  ],
+  "etapas": [
+   {
+    "t": "Descubra os mg por tubete",
+    "txt": "Concentração × 10 × 1,8 mL: 2% = 36 mg; 3% = 54 mg; 4% = 72 mg; 0,5% = 9 mg.",
+    "erro": "Esquecer que articaína 4% tem o dobro de sal por tubete que a lidocaína 2%."
+   },
+   {
+    "t": "Calcule pelo peso",
+    "txt": "Peso × dose máxima por kg (ex.: lidocaína 4,4 mg/kg).",
+    "erro": "Usar a dose do FDA no consultório sem suporte para intercorrências."
+   },
+   {
+    "t": "Aplique o teto absoluto",
+    "txt": "Se o resultado passar do máximo absoluto (lidocaína 300 mg, articaína 500 mg), vale o teto.",
+    "erro": "Liberar 12 tubetes para um adulto de 100 kg."
+   },
+   {
+    "t": "Confira o vasoconstritor",
+    "txt": "Cardiopata controlado: máx. 0,04 mg de epinefrina (2 tubetes de 1:100.000 ou 4 de 1:200.000). Gestante: 2 tubetes.",
+    "erro": "Calcular só o sal e esquecer o limite da epinefrina."
+   },
+   {
+    "t": "Injete com segurança",
+    "txt": "Aspire antes, injete devagar (~1 mL/min, ~90 s por tubete) e observe o paciente.",
+    "erro": "Injeção rápida sem aspiração: risco de sobredosagem relativa por via intravascular."
+   }
+  ]
+ },
+ "atualizado": "11/2026"
+}
+-->
+<p>A maior parte das reações graves à anestesia local vem de <strong>sobredosagem</strong>. Ela pode ser <em>absoluta</em> (tubetes demais) ou <em>relativa</em> (dose normal injetada dentro de um vaso). Por isso: aspirar sempre e injetar devagar, a cerca de 1 mL/min, ou seja, ~90 s por tubete.</p>
+<h4>Quanto sal anestésico há em um tubete</h4>
+<p>Concentração em % × 10 = mg/mL. Multiplique por 1,8 mL (volume do tubete no Brasil): <strong>0,5% = 9 mg · 2% = 36 mg · 3% = 54 mg · 4% = 72 mg</strong>.</p>
+<div class="tbl"><table>
+  <thead><tr><th>Anestésico</th><th>Dose máx. por kg</th><th>Máx. absoluto</th><th>Tubetes (máx./sessão)</th></tr></thead>
+  <tbody>
+    <tr><td>Lidocaína 2%</td><td class="n">4,4 mg</td><td class="n">300 mg</td><td class="n">8,3</td></tr>
+    <tr><td>Mepivacaína 2%</td><td class="n">4,4 mg</td><td class="n">300 mg</td><td class="n">8,3</td></tr>
+    <tr><td>Mepivacaína 3%</td><td class="n">4,4 mg</td><td class="n">300 mg</td><td class="n">5,5</td></tr>
+    <tr><td>Articaína 4%</td><td class="n">7 mg</td><td class="n">500 mg</td><td class="n">6,9</td></tr>
+    <tr><td>Prilocaína 3%</td><td class="n">6 mg</td><td class="n">400 mg</td><td class="n">7,4</td></tr>
+    <tr><td>Bupivacaína 0,5%</td><td class="n">1,3 mg</td><td class="n">90 mg</td><td class="n">10</td></tr>
+  </tbody>
+</table></div>
+<p>São as doses <strong>conservadoras</strong> (ADA) adotadas pelo livro para o consultório, onde o suporte para emergências é limitado. O FDA aceita valores maiores (por exemplo, lidocaína 7 mg/kg). Em pacientes com oxigenação comprometida, reduzir a prilocaína para 2,5 mg/kg. Na bupivacaína, na prática não é preciso passar de 2–3 tubetes.</p>
+<h4>Exemplo de cálculo (lidocaína 2%)</h4>
+<ul>
+  <li>Criança de 20 kg: 20 × 4,4 = 88 mg ÷ 36 = <strong>2,4 tubetes</strong>.</li>
+  <li>Adulto de 60 kg: 60 × 4,4 = 264 mg ÷ 36 = <strong>7,3 tubetes</strong>.</li>
+  <li>Adulto de 100 kg: o peso daria 440 mg, mas o teto é 300 mg ÷ 36 = <strong>8,3 tubetes</strong>.</li>
+</ul>
+<h4>Quando o limite é o vasoconstritor</h4>
+<ul>
+  <li><strong>Doença cardiovascular controlada</strong>: no máximo <strong>0,04 mg de epinefrina por sessão</strong>. Isso dá 1 tubete de 1:50.000 (não recomendado), 2 de 1:100.000 ou 4 de 1:200.000. Felipressina: até 3 tubetes.</li>
+  <li><strong>Gestantes</strong>: até 2 tubetes por sessão, qualquer que seja a solução.</li>
+  <li><strong>Hipertireoidismo controlado</strong>: até 2 tubetes com epinefrina.</li>
+</ul>
+
+<h4>Calculadora de tubetes</h4>
+<div class="calc" id="calc">
+  <div class="fields">
+    <div><label for="calc-peso">Peso do paciente (kg)</label><input id="calc-peso" type="number" min="5" max="200" step="1" value="70"></div>
+    <div><label for="calc-an">Anestésico</label>
+      <select id="calc-an">
+        <option value="lido">Lidocaína 2% + epi 1:100.000</option>
+        <option value="lido200">Lidocaína 2% + epi 1:200.000</option>
+        <option value="mepi2">Mepivacaína 2% + epi 1:100.000</option>
+        <option value="mepi3">Mepivacaína 3% sem vasoconstritor</option>
+        <option value="arti100">Articaína 4% + epi 1:100.000</option>
+        <option value="arti200">Articaína 4% + epi 1:200.000</option>
+        <option value="prilo">Prilocaína 3% + felipressina</option>
+        <option value="bupi">Bupivacaína 0,5% + epi 1:200.000</option>
+      </select></div>
+    <label class="chk" for="calc-card"><input id="calc-card" type="checkbox"> Doença cardiovascular controlada (máx. 0,04 mg de epinefrina)</label>
+    <label class="chk" for="calc-gest"><input id="calc-gest" type="checkbox"> Gestante (máx. 2 tubetes por sessão)</label>
+  </div>
+  <div class="out" aria-live="polite">
+    <span class="eyebrow">Máximo por sessão</span>
+    <div class="big" id="calc-tub">8,3<small>tubetes</small></div>
+    <div class="row"><span>Dose de sal anestésico</span><span id="calc-mg">300 mg</span></div>
+    <div class="row"><span>Pelo peso</span><span id="calc-kg">308 mg</span></div>
+    <div class="row"><span>Fator limitante</span><span id="calc-lim">máx. absoluto</span></div>
+    <p class="note" id="calc-note"></p>
+  </div>
+</div>

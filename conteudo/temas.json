@@ -1,0 +1,38 @@
+[
+ {
+  "id": "periodontia",
+  "nome": "Periodontia",
+  "cor": "--c-perio",
+  "descricao": "Tecidos de suporte, diagnóstico pela sondagem e tratamento periodontal."
+ },
+ {
+  "id": "endodontia",
+  "nome": "Endodontia",
+  "cor": "--c-endo",
+  "descricao": "Diagnóstico pulpar e o tratamento de canal do acesso à obturação."
+ },
+ {
+  "id": "cirurgia",
+  "nome": "Cirurgia oral",
+  "cor": "--c-cir",
+  "descricao": "Planejamento, exodontias, terceiros molares, suturas e complicações (sem bucomaxilofacial)."
+ },
+ {
+  "id": "dentistica",
+  "nome": "Dentística",
+  "cor": "--c-dent",
+  "descricao": "Diagnóstico de cárie, preparo, adesão e restaurações diretas."
+ },
+ {
+  "id": "anestesia",
+  "nome": "Anestesia",
+  "cor": "--c-anest, #0E7490",
+  "descricao": "Anestésicos locais, vasoconstritores, técnicas, doses máximas e escolha da solução."
+ },
+ {
+  "id": "farmacologia",
+  "nome": "Farmacologia",
+  "cor": "--c-farm",
+  "descricao": "Analgesia, antibióticos, sedação, pacientes especiais e prescrição."
+ }
+]

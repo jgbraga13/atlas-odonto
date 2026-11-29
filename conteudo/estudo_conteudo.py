@@ -1,0 +1,146 @@
+# Acrescenta flashcards, questões, "cai em prova", procedimentos e comparações aos resumos conferidos.
+import json,re
+def upd(rid, **kw):
+    p=f'resumos/{rid}.html'; s=open(p).read(); m=re.match(r'<!--\n(.*?)\n-->\n',s,re.S); meta=json.loads(m.group(1))
+    meta.update(kw); meta.setdefault('atualizado','11/2026')
+    open(p,'w').write('<!--\n'+json.dumps(meta,ensure_ascii=False,indent=1)+'\n-->\n'+s[m.end():])
+Q=lambda q,o,c,e:{"q":q,"o":o,"c":c,"e":e}
+
+upd('pe-anatomia',
+ flashcards=[["Quais estruturas formam o periodonto de sustentação?","Cemento, ligamento periodontal e osso alveolar."],
+  ["Qual a profundidade de sondagem de um sulco gengival clinicamente normal?","2 a 3 mm."],
+  ["Quanto medem, em média, o epitélio juncional e a inserção conjuntiva (Gargiulo, 1961)?","Epitélio juncional ≈ 0,97 mm e inserção conjuntiva ≈ 1,07 mm: cerca de 2 mm de espaço biológico."],
+  ["Como se confirma clinicamente a violação do espaço biológico?","Sondando, sob anestesia, do sulco até o osso: menos de 2 mm entre a margem e o osso em um ou mais pontos."],
+  ["Onde a faixa de gengiva inserida é mais larga e onde é mais estreita?","Mais larga nos incisivos (3,5–4,5 mm na maxila) e mais estreita nos pré-molares (~1,8–1,9 mm)."]],
+ questoes=[Q("Uma coroa foi cimentada com a margem a 1 mm da crista óssea e a gengiva segue inflamada sem outra causa. O diagnóstico mais provável é:",["Gengivite induzida por biofilme","Violação do espaço biológico","Abscesso periodontal","Hiperplasia medicamentosa"],1,"Margem a 2 mm ou menos do osso com inflamação persistente indica violação do espaço biológico."),
+  Q("A gengiva inserida vai:",["Da margem gengival até a crista óssea","Da projeção do fundo do sulco até a junção mucogengival","Da junção cemento-esmalte até o ápice","Da papila até a mucosa alveolar"],1,"É a distância entre a junção mucogengival e a projeção do fundo do sulco ou da bolsa.")],
+ prova=["Espaço biológico ≈ 2 mm (1,07 conjuntivo + 0,97 epitélio juncional); com o sulco, ~3 mm até a crista.","Não confundir gengiva inserida com faixa de gengiva queratinizada (esta inclui a gengiva marginal)."])
+
+upd('pe-exame',
+ flashcards=[["Qual a diferença entre PS e NIC?","PS vai da margem gengival ao fundo da bolsa; NIC vai da junção cemento-esmalte ao fundo e mede a perda de inserção."],
+  ["Com que força a sonda fica no epitélio juncional e com qual chega ao osso?","Até ~30 g fica no epitélio juncional; ~50 g chega ao nível ósseo."],
+  ["Como é a mobilidade grau III?","Mobilidade intensa vestíbulo-lingual e/ou mésio-distal combinada com deslocamento vertical."],
+  ["Furca grau II de Glickman?","Lesão em \"beco sem saída\": componente horizontal definido, mas a sonda não atravessa."],
+  ["O que diferencia a furca grau IV da grau III?","No grau IV a retração gengival deixa o túnel visível; no III a entrada está coberta por tecido mole."]],
+ questoes=[Q("Margem gengival 2 mm abaixo da JCE e profundidade de sondagem de 3 mm. O NIC é:",["1 mm","3 mm","5 mm","2 mm"],2,"Com recessão, NIC = PS + recessão = 3 + 2 = 5 mm."),
+  Q("A sonda atravessa a furca de um molar inferior, mas a entrada está coberta por gengiva. Pela classificação de Glickman, é grau:",["I","II","III","IV"],2,"Grau III: sem osso no teto da furca, sonda atravessa, entrada coberta por tecido mole."),
+  Q("Qual NÃO é causa de aumento da mobilidade dentária?",["Trauma oclusal","Inflamação que se estende ao ligamento","Cirurgia periodontal recente","Esmalte hipomineralizado"],3,"Perda óssea, trauma oclusal, inflamação, cirurgia recente, gravidez e contraceptivos aumentam a mobilidade.")],
+ prova=["NIC = PS + recessão (ou PS − distância da margem acima da JCE).","Glickman tem 4 graus; o IV é o túnel visível."])
+
+upd('pe-higiene',
+ flashcards=[["Qual técnica de escovação o Carranza recomenda para o paciente periodontal?","A técnica de Bass (escovação sulcular com movimento vibratório)."],
+  ["Qual o ângulo das cerdas na técnica de Bass?","45° em relação ao longo eixo do dente, voltadas para o sulco."],
+  ["A técnica de Fones é de qual tipo de movimento?","Circular."],
+  ["Quais os efeitos adversos locais da clorexidina?","Manchas marrons em dentes, língua e restaurações e alteração transitória do paladar."]],
+ questoes=[Q("Na técnica de Bass, a pressão das cerdas deve ser:",["Mínima, sem tocar a gengiva","Suficiente para empalidecer a gengiva","Forte, com movimentos longos horizontais","Aplicada só na face oclusal"],1,"Pressão vibratória suave, firme o bastante para empalidecer a gengiva, sem tirar as pontas do lugar."),
+  Q("Stillman, Charters e Bass são técnicas de movimento:",["Circular","Vibratório","Vertical","Horizontal"],1,"São as técnicas vibratórias; Fones é circular, Leonard vertical e Scrub horizontal.")],
+ prova=["Bass: cabeça da escova paralela ao plano oclusal, 3–4 dentes por vez, cerdas a 45° no sulco, vaivém curto."],
+ procedimento={"titulo":"Instrução de higiene: técnica de Bass","instrumental":["Escova de cerdas macias","Evidenciador de placa","Espelho de mão para o paciente","Fio dental e escova interdental"],
+  "checklist":["Evidenciar a placa e mostrar ao paciente onde ela está","Perguntar como o paciente escova hoje","Escolher escova macia de tamanho adequado"],
+  "etapas":[{"t":"Posicione a escova","txt":"Cabeça da escova paralela ao plano oclusal, cobrindo 3 a 4 dentes, começando no dente mais distal do arco.","erro":"Começar pelos dentes da frente e esquecer a distal dos últimos molares."},
+   {"t":"Incline as cerdas a 45°","txt":"Pontas das cerdas na margem gengival, a 45° do longo eixo, apontando para o sulco.","erro":"Deixar as cerdas perpendiculares ao dente, sem alcançar o sulco."},
+   {"t":"Vibre sem deslocar","txt":"Movimentos curtos de vaivém, com pressão suave que empalidece a gengiva, sem tirar as pontas das cerdas do lugar.","erro":"Fazer movimentos longos e horizontais (técnica de Scrub), que traumatizam a gengiva."},
+   {"t":"Avance de forma sistemática","txt":"Passe para o grupo de dentes seguinte sobrepondo um dente, nas faces vestibulares e linguais dos dois arcos.","erro":"Pular a face lingual dos inferiores, onde a placa mais se acumula."},
+   {"t":"Complete a limpeza interdental","txt":"Fio dental nas ameias fechadas e escova interdental nas abertas. Reavalie com evidenciador na consulta seguinte.","erro":"Dar a instrução uma vez só, sem reforço e sem conferir o resultado."}]})
+
+upd('pe-rar',
+ flashcards=[["Gracey 11-12 e 13-14: onde se usa cada uma?","11-12 nas faces mesiais e 13-14 nas faces distais dos dentes posteriores."],
+  ["Gracey 7-8 e 9-10?","Dentes posteriores, faces vestibular e lingual."],
+  ["Qual a angulação de inserção da cureta na bolsa?","O mais próximo possível de 0°."],
+  ["Qual a angulação de trabalho na raspagem?","Entre 45° e 90° (pouco menos de 90° no cálculo pesado)."],
+  ["Que parte da lâmina deve ficar adaptada ao dente?","O terço inferior, junto à ponta."],
+  ["O que é a cureta After Five?","Gracey com haste terminal 3 mm mais longa, para bolsas profundas."]],
+ questoes=[Q("Para raspar a face distal de um molar inferior, a cureta Gracey indicada é:",["5-6","7-8","11-12","13-14"],3,"13-14 é para as faces distais dos posteriores."),
+  Q("Com angulação de trabalho abaixo de 45°, o que acontece com o cálculo?",["É removido com mais eficiência","A lâmina desliza e o cálculo fica polido","A lâmina corta o tecido mole","A raiz é alisada sem pressão"],1,"Abaixo de 45° a borda não engaja o cálculo, que fica liso e mais difícil de detectar."),
+  Q("A angulação acima de 90° é usada de propósito em:",["Raspagem de cálculo pesado","Alisamento radicular","Curetagem gengival","Inserção da cureta"],2,"Acima de 90° a borda age sobre a parede mole da bolsa: curetagem gengival.")],
+ prova=["Gracey: ímpar/par em pares; 11-12 mesial, 13-14 distal.","Inserção a 0°, trabalho entre 45° e 90°, terço inferior da lâmina adaptado."],
+ procedimento={"titulo":"Raspagem e alisamento radicular com curetas Gracey","instrumental":["Espelho, pinça e sonda periodontal milimetrada","Sonda exploradora (n.º 11/12)","Curetas Gracey 5-6, 7-8, 11-12 e 13-14 afiadas","Pedra de afiar","Anestésico local e seringa carpule","Gaze e sugador; clorexidina 0,12% para bochecho"],
+  "checklist":["Periograma atualizado (PS, NIC, sangramento)","Avaliação sistêmica e anestesia calculada","Curetas afiadas","Bochecho prévio de clorexidina"],
+  "etapas":[{"t":"Empunhe e apoie","txt":"Empunhadura de caneta modificada e apoio digital firme no mesmo arco, perto do dente trabalhado.","erro":"Apoio distante ou instável, que tira o controle da lâmina."},
+   {"t":"Escolha a cureta pela face","txt":"Haste terminal paralela à face trabalhada: 11-12 nas mesiais e 13-14 nas distais dos posteriores; 7-8 em vestibular e lingual.","erro":"Usar a ponta errada do par, com a lâmina voltada para o tecido mole."},
+   {"t":"Insira a 0°","txt":"Com a face da lâmina rente à raiz, deslize até a base da bolsa sem forçar.","erro":"Inserir já angulado, lacerando o epitélio da bolsa."},
+   {"t":"Adapte o terço inferior","txt":"Mantenha os últimos milímetros da lâmina em contato com o dente, girando o cabo nas convexidades e concavidades.","erro":"Adaptar só o terço médio: a ponta sobressai e fere a gengiva."},
+   {"t":"Angule e raspe","txt":"Abra para 45°–90° (pouco menos de 90° no cálculo pesado) e faça tração curta e firme, em direção vertical ou oblíqua, sobrepondo os movimentos.","erro":"Angulação abaixo de 45°: o cálculo é só polido e permanece."},
+   {"t":"Alise a raiz","txt":"Diminua a pressão lateral e faça movimentos mais longos e leves até a superfície ficar lisa à sonda exploradora.","erro":"Pressão excessiva e repetida, que risca o cemento."},
+   {"t":"Confira e oriente","txt":"Explore todas as faces, irrigue, oriente a higiene e agende reavaliação.","erro":"Deixar cálculo residual, o que favorece abscesso depois da raspagem."}]})
+
+upd('pe-abscesso', aviso=True,
+ flashcards=[["Quais os três tipos de abscesso periodontal?","Gengival, periodontal e pericoronário."],
+  ["Teste que ajuda a separar abscesso periodontal de pulpar?","A vitalidade pulpar: polpa vital no periodontal, não vital no pulpar."],
+  ["Quando dar antibiótico sistêmico no abscesso agudo?","Celulite, bolsa profunda inacessível, febre, linfadenopatia ou imunossupressão."],
+  ["Antibiótico sozinho resolve o abscesso periodontal?","Não: sem drenagem e raspagem subgengival, o antibiótico isolado é contraindicado."]],
+ questoes=[Q("Paciente com edema na gengiva vestibular de um molar com bolsa de 7 mm, perda óssea na furca e teste de vitalidade positivo. Diagnóstico mais provável:",["Abscesso apical agudo","Abscesso periodontal","Pericoronarite","Abscesso gengival por corpo estranho"],1,"Bolsa preexistente, perda óssea na furca e polpa vital apontam para abscesso periodontal."),
+  Q("Qual é a primeira conduta no abscesso periodontal agudo acessível?",["Antibiótico por 7 dias e reavaliar","Drenagem pela bolsa, irrigação e, se possível, raspagem","Exodontia imediata","Cirurgia regenerativa"],1,"Drenagem e desbridamento resolvem a fase aguda; o antibiótico é adjuvante quando indicado.")],
+ prova=["Cálculo residual após raspagem é causa clássica de abscesso.","Antibiótico só como adjuvante, com sinais sistêmicos ou disseminação."],
+ comparar=[{"tema":"Antibiótico em infecção periodontal aguda","a":{"fonte":"Carranza (cap. 42)","texto":"Amoxicilina 1 g de ataque e depois 500 mg 3 vezes ao dia por 3 dias, com reavaliação. Alérgicos: clindamicina 600 mg de ataque e 300 mg 4 vezes ao dia."},
+   "b":{"fonte":"Andrade (cap. 10, pericoronarite)","texto":"Amoxicilina 500 mg a cada 8 h, inicialmente por 3 dias, reavaliando antes de 72 h; alérgicos: clindamicina 300 mg a cada 8 h."},
+   "nota":"As duas fontes concordam em tratamento curto com reavaliação em 72 h. Diferem na dose de ataque e na posologia da clindamicina."}],
+ procedimento={"titulo":"Drenagem de abscesso periodontal","instrumental":["Anestésico tópico e local","Sonda periodontal e curetas","Lâmina de bisturi n.º 15 (se houver flutuação)","Seringa com soro fisiológico","Gaze","Clorexidina 0,12%"],
+  "checklist":["Diferenciar de abscesso pulpar (teste de vitalidade)","Avaliar sinais sistêmicos para decidir antibiótico","Revisar história médica (diabetes, imunossupressão)"],
+  "etapas":[{"t":"Anestesie","txt":"Anestesia tópica e infiltrativa ao redor da lesão, sem injetar dentro do abscesso.","erro":"Injetar no meio da coleção purulenta: dói e anestesia mal."},
+   {"t":"Drene pela bolsa","txt":"Afaste suavemente a parede da bolsa com sonda ou cureta para abrir caminho ao pus. Faça pressão digital leve e irrigue.","erro":"Instrumentar de forma agressiva em tecido muito inflamado."},
+   {"t":"Incise se estiver flutuante","txt":"Sem drenagem pela bolsa e com flutuação, faça incisão vertical no ponto mais flutuante com lâmina 15 e afaste as bordas.","erro":"Incisar sem flutuação, antes de o abscesso estar localizado."},
+   {"t":"Desbride se possível","txt":"Lesão pequena e acessível: raspagem e alisamento na mesma sessão. Lesão grande: adiar e usar antibiótico.","erro":"Deixar de remover o cálculo que causou o abscesso."},
+   {"t":"Oriente e reavalie","txt":"Bochechos com água morna e sal e clorexidina, hidratação, analgésico. Reavaliar em 24 h e tratar a doença crônica depois.","erro":"Considerar o caso resolvido sem tratar a bolsa remanescente."}]})
+
+upd('pe-cirurgia',
+ flashcards=[["Indicações da gengivectomia?","Bolsas supraósseas de parede fibrosa, aumentos gengivais e abscessos periodontais supraósseos."],
+  ["Contraindicações da gengivectomia?","Necessidade de cirurgia óssea, fundo da bolsa apical à junção mucogengival e exigência estética anterior."],
+  ["O retalho de Widman modificado reduz a bolsa?","Não: ele dá acesso à raiz e remove o revestimento da bolsa; só a contração da cicatrização reduz a profundidade."],
+  ["A que distância do dente é feita a incisão em bisel interno do Widman modificado?","A 1–2 mm do dente, seguindo o festonado."]],
+ questoes=[Q("Bolsa de 6 mm com fundo apical à junção mucogengival. A gengivectomia está:",["Indicada","Contraindicada","Indicada só com laser","Indicada se a gengiva for fibrosa"],1,"Fundo da bolsa apical à junção mucogengival é contraindicação."),
+  Q("Qual retalho transforma a parede queratinizada da bolsa em gengiva inserida?",["Widman modificado","Retalho reposicionado","Retalho deslocado apicalmente","Gengivectomia"],2,"O deslocado apicalmente posiciona a parede da bolsa mais apical, preservando ou aumentando a gengiva inserida.")],
+ prova=["Gengivectomia: bisel externo; retalhos: bisel interno.","A escolha do retalho depende da profundidade da bolsa e da posição da junção mucogengival."])
+
+upd('fa-al-fundamentos',
+ flashcards=[["Como os anestésicos locais bloqueiam o impulso nervoso?","A forma não ionizada atravessa a membrana; dentro do axônio, a forma ionizada bloqueia o canal de sódio."],
+  ["Qual o único éster usado na odontologia brasileira?","A benzocaína, só como anestésico tópico."],
+  ["Duração pulpar da lidocaína 2% sem e com vasoconstritor?","5–10 min sem vasoconstritor; 40–60 min com."],
+  ["Por que a articaína funciona em infiltrativa até na mandíbula?","O anel tiofeno aumenta a difusão nos tecidos."],
+  ["Que reação a prilocaína em dose alta pode causar?","Metemoglobinemia."],
+  ["Por que a bupivacaína é usada a 0,5%?","Porque sua potência e cardiotoxicidade são cerca de 4 vezes maiores que as da lidocaína."]],
+ questoes=[Q("Paciente com contraindicação a vasoconstritor, procedimento de 20 min. Melhor escolha:",["Lidocaína 2% sem vasoconstritor","Mepivacaína 3% sem vasoconstritor","Bupivacaína 0,5% com epinefrina","Articaína 4% com epinefrina"],1,"A mepivacaína 3% pura dá ~20 min (infiltrativa) a ~40 min (bloqueio); a lidocaína pura dura só 5–10 min."),
+  Q("Qual anestésico tem metabolismo também plasmático e meia-vida curta?",["Lidocaína","Mepivacaína","Articaína","Bupivacaína"],2,"A articaína é metabolizada no fígado e no plasma, com meia-vida de cerca de 40 min."),
+  Q("A bupivacaína não é recomendada para menores de 12 anos porque:",["É hepatotóxica","Causa metemoglobinemia","A anestesia longa dos tecidos moles favorece mordedura do lábio","Não atravessa a bainha nervosa"],2,"A anestesia dos tecidos moles pode durar horas.")],
+ prova=["Amida × éster: ésteres causam mais alergia (benzocaína só tópica).","Articaína: ótima infiltrativa, mais parestesia em bloqueio."])
+
+upd('fa-vasoconstritores',
+ flashcards=[["Três vantagens de associar vasoconstritor ao anestésico?","Maior duração, menor toxicidade sistêmica e hemostasia."],
+  ["Qual concentração de epinefrina o Andrade prefere e por quê?","1:100.000: boa hemostasia sem o efeito rebote da 1:50.000."],
+  ["Por que a felipressina dá pouca hemostasia?","Age nos receptores V1, sobretudo nas vênulas, com pouco efeito arteriolar."],
+  ["Por que um tubete antigo arde mais?","O bissulfito reage com o oxigênio e acidifica a solução."],
+  ["Pode deixar tubetes imersos em álcool?","Não: o diafragma é semipermeável e o álcool pode causar ardência e parestesia."]],
+ questoes=[Q("Qual vasoconstritor está associado a mais relatos de cefaleia intensa e necrose?",["Epinefrina","Norepinefrina","Felipressina","Corbadrina"],1,"A norepinefrina tem 25% da potência da epinefrina e mais efeitos adversos."),
+  Q("A felipressina vem associada a qual anestésico no Brasil?",["Lidocaína","Articaína","Prilocaína","Bupivacaína"],2,"Prilocaína 3% com felipressina 0,03 UI/mL.")],
+ prova=["Felipressina = prilocaína; epinefrina 1:100.000 é a escolha para hemostasia.","Bissulfito: atenção em alérgicos a sulfito e asmáticos corticodependentes."])
+
+upd('fa-doses', aviso=True,
+ flashcards=[["Quantos mg de sal há num tubete de solução a 2%?","36 mg (20 mg/mL × 1,8 mL)."],
+  ["Dose máxima de lidocaína por kg e máximo absoluto (Andrade/ADA)?","4,4 mg/kg, até 300 mg (8,3 tubetes)."],
+  ["Dose máxima da articaína?","7 mg/kg, até 500 mg (6,9 tubetes)."],
+  ["Limite de epinefrina por sessão em cardiopata controlado?","0,04 mg: 2 tubetes de 1:100.000 ou 4 de 1:200.000."],
+  ["Limite de tubetes em gestante?","2 tubetes por sessão."],
+  ["Velocidade de injeção recomendada?","Cerca de 1 mL/min: ~90 s por tubete, após aspiração negativa."]],
+ questoes=[Q("Criança de 20 kg, lidocaína 2% com epinefrina. Número máximo de tubetes:",["1,2","2,4","3,6","4,4"],1,"20 × 4,4 = 88 mg ÷ 36 mg = 2,4 tubetes."),
+  Q("Adulto de 100 kg, lidocaína 2%. Máximo por sessão:",["12,2 tubetes","11 tubetes","8,3 tubetes","7,3 tubetes"],2,"O peso daria 440 mg, mas o máximo absoluto é 300 mg = 8,3 tubetes."),
+  Q("Hipertenso controlado, articaína 4% com epinefrina 1:100.000. Limite pela epinefrina:",["1 tubete","2 tubetes","4 tubetes","6,9 tubetes"],1,"0,04 mg ÷ 0,018 mg por tubete ≈ 2 tubetes.")],
+ prova=["mg por tubete = % × 10 × 1,8.","Em ASA I o limite é o sal; em cardiopata, a epinefrina (0,04 mg)."],
+ comparar=[{"tema":"Dose máxima de lidocaína","a":{"fonte":"ADA, adotada pelo Andrade (Tabela 5.2)","texto":"4,4 mg/kg, máximo absoluto de 300 mg (8,3 tubetes)."},"b":{"fonte":"FDA, citado pelo Andrade","texto":"7 mg/kg e até 11 tubetes."},"nota":"O livro prefere a dose conservadora no consultório, onde o suporte para intercorrências é limitado."}],
+ procedimento={"titulo":"Calcular e aplicar a dose anestésica com segurança","instrumental":["Seringa carpule com refluxo","Agulha curta ou longa conforme a técnica","Tubetes do anestésico escolhido","Anestésico tópico","Ficha com peso e condição sistêmica do paciente"],
+  "checklist":["Peso do paciente anotado","Condição sistêmica avaliada (cardiopatia, gestação, tireoide, sulfito)","Pressão arterial aferida","Anestésico e vasoconstritor escolhidos"],
+  "etapas":[{"t":"Descubra os mg por tubete","txt":"Concentração × 10 × 1,8 mL: 2% = 36 mg; 3% = 54 mg; 4% = 72 mg; 0,5% = 9 mg.","erro":"Esquecer que articaína 4% tem o dobro de sal por tubete que a lidocaína 2%."},
+   {"t":"Calcule pelo peso","txt":"Peso × dose máxima por kg (ex.: lidocaína 4,4 mg/kg).","erro":"Usar a dose do FDA no consultório sem suporte para intercorrências."},
+   {"t":"Aplique o teto absoluto","txt":"Se o resultado passar do máximo absoluto (lidocaína 300 mg, articaína 500 mg), vale o teto.","erro":"Liberar 12 tubetes para um adulto de 100 kg."},
+   {"t":"Confira o vasoconstritor","txt":"Cardiopata controlado: máx. 0,04 mg de epinefrina (2 tubetes de 1:100.000 ou 4 de 1:200.000). Gestante: 2 tubetes.","erro":"Calcular só o sal e esquecer o limite da epinefrina."},
+   {"t":"Injete com segurança","txt":"Aspire antes, injete devagar (~1 mL/min, ~90 s por tubete) e observe o paciente.","erro":"Injeção rápida sem aspiração: risco de sobredosagem relativa por via intravascular."}]})
+
+upd('fa-escolha-anestesico', aviso=True,
+ flashcards=[["Anestésico sem vasoconstritor para procedimento de até 30 min?","Mepivacaína 3%."],
+  ["Epinefrina contraindicada e procedimento de mais de 30 min?","Prilocaína 3% com felipressina."],
+  ["A partir de que pressão os eletivos devem ser adiados, segundo o Andrade?","Acima de 160/100 mmHg."],
+  ["Hipertenso até 160/100: limite de tubetes?","2 de epinefrina 1:100.000, 4 de 1:200.000 ou 3 de felipressina."],
+  ["Opções anestésicas para alérgico a sulfito?","Prilocaína com felipressina ou mepivacaína 3% sem vasoconstritor."]],
+ questoes=[Q("Paciente com PA de 170/105 mmHg e pulpite. Conduta segundo o Andrade:",["Adiar tudo e encaminhar","Atender a urgência com prilocaína/felipressina, rápido e sob sedação","Atender com lidocaína 1:50.000","Prescrever AINE e remarcar"],1,"Eletivos ficam contraindicados, mas a urgência é atendida com felipressina (2–3 tubetes), até 30 min, sob sedação."),
+  Q("Qual NÃO contraindica o uso de epinefrina?",["Feocromocitoma","Hipertireoidismo não controlado","Uso recente de cocaína","Diabetes controlado"],3,"Diabetes controlado não está entre as contraindicações listadas.")],
+ prova=["Epinefrina é segura em dose baixa: 1 tubete 1:100.000 = 0,018 mg.","Hipertireoidismo controlado: até 2 tubetes; não controlado: adiar o tratamento."])
+print('ok')

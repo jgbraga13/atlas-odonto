@@ -1,0 +1,115 @@
+[
+ {
+  "id": "andrade-2014",
+  "tipo": "livro",
+  "titulo": "Terapêutica medicamentosa em odontologia",
+  "autores": "Eduardo Dias de Andrade (org.)",
+  "edicao": "3. ed.",
+  "editora": "Artes Médicas",
+  "cidade": "São Paulo",
+  "ano": 2014,
+  "temas": [
+   "farmacologia",
+   "anestesia"
+  ],
+  "abnt": "ANDRADE, E. D. (org.). Terapêutica medicamentosa em odontologia. 3. ed. São Paulo: Artes Médicas, 2014."
+ },
+ {
+  "id": "malamed-2013",
+  "tipo": "livro",
+  "titulo": "Manual de anestesia local",
+  "autores": "Stanley F. Malamed",
+  "edicao": "6. ed.",
+  "editora": "Elsevier",
+  "cidade": "Rio de Janeiro",
+  "ano": 2013,
+  "temas": [
+   "anestesia"
+  ],
+  "abnt": "MALAMED, S. F. Manual de anestesia local. 6. ed. Rio de Janeiro: Elsevier, 2013."
+ },
+ {
+  "id": "carranza-12",
+  "tipo": "livro",
+  "titulo": "Carranza: periodontia clínica",
+  "autores": "Michael G. Newman, Henry H. Takei, Perry R. Klokkevold, Fermin A. Carranza",
+  "edicao": "12. ed.",
+  "editora": "Elsevier",
+  "cidade": "Rio de Janeiro",
+  "ano": 2016,
+  "temas": [
+   "periodontia"
+  ],
+  "abnt": "NEWMAN, M. G.; TAKEI, H. H.; KLOKKEVOLD, P. R.; CARRANZA, F. A. Carranza: periodontia clínica. 12. ed. Rio de Janeiro: Elsevier, 2016."
+ },
+ {
+  "id": "lopes-siqueira-2020",
+  "tipo": "livro",
+  "titulo": "Endodontia: biologia e técnica",
+  "autores": "Hélio Pereira Lopes, José Freitas Siqueira Jr.",
+  "edicao": "5. ed.",
+  "editora": "Guanabara Koogan",
+  "cidade": "Rio de Janeiro",
+  "ano": 2020,
+  "temas": [
+   "endodontia"
+  ],
+  "abnt": "LOPES, H. P.; SIQUEIRA JR., J. F. Endodontia: biologia e técnica. 5. ed. Rio de Janeiro: Guanabara Koogan, 2020."
+ },
+ {
+  "id": "navarro-cirugia",
+  "tipo": "livro",
+  "titulo": "Cirugía oral",
+  "autores": "Carlos Navarro Vila (dir.)",
+  "edicao": "",
+  "editora": "Arán Ediciones",
+  "cidade": "Madrid",
+  "ano": null,
+  "temas": [
+   "cirurgia"
+  ],
+  "abnt": "NAVARRO VILA, C. (dir.). Cirugía oral. Madrid: Arán Ediciones. (dados da edição a confirmar)"
+ },
+ {
+  "id": "pereira-dentistica",
+  "tipo": "livro",
+  "titulo": "Dentística: uma abordagem multidisciplinar",
+  "autores": "José Carlos Pereira, Camillo Anauate-Netto, Silvia Alencar Gonçalves",
+  "edicao": "",
+  "editora": "Artes Médicas",
+  "cidade": "São Paulo",
+  "ano": 2014,
+  "temas": [
+   "dentistica"
+  ],
+  "abnt": "PEREIRA, J. C.; ANAUATE-NETTO, C.; GONÇALVES, S. A. Dentística: uma abordagem multidisciplinar. São Paulo: Artes Médicas, 2014."
+ },
+ {
+  "id": "aap-efp-2017",
+  "tipo": "diretriz",
+  "titulo": "Classificação das doenças e condições periodontais e peri-implantares",
+  "autores": "Caton J. G. et al. (AAP/EFP)",
+  "edicao": "",
+  "editora": "Journal of Clinical Periodontology",
+  "cidade": "",
+  "ano": 2018,
+  "temas": [
+   "periodontia"
+  ],
+  "abnt": "CATON, J. G. et al. A new classification scheme for periodontal and peri-implant diseases and conditions – Introduction and key changes from the 1999 classification. Journal of Clinical Periodontology, v. 45, supl. 20, p. S1-S8, 2018."
+ },
+ {
+  "id": "aha-2021",
+  "tipo": "diretriz",
+  "titulo": "Prevenção da endocardite infecciosa (AHA)",
+  "autores": "Wilson W. R. et al. (American Heart Association)",
+  "edicao": "",
+  "editora": "Circulation",
+  "cidade": "",
+  "ano": 2021,
+  "temas": [
+   "farmacologia"
+  ],
+  "abnt": "WILSON, W. R. et al. Prevention of viridans group streptococcal infective endocarditis: a scientific statement from the American Heart Association. Circulation, v. 143, n. 20, p. e963-e978, 2021."
+ }
+]

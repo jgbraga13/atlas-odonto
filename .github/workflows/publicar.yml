@@ -1,0 +1,41 @@
+name: Publicar Atlas Odonto
+
+on:
+  push:
+    branches: [main]
+    paths: ['conteudo/**', 'public/**', 'firestore.rules', 'firebase.json']
+  workflow_dispatch:
+
+concurrency: publicar
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Credencial do Firebase (segredo do repositório)
+        env:
+          SA: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+        run: printf '%s' "$SA" > "$RUNNER_TEMP/sa.json"
+      - name: Gerar biblioteca.json a partir dos resumos
+        working-directory: conteudo
+        run: python3 gerar.py
+      - name: Publicar a biblioteca no Firestore
+        env:
+          GOOGLE_APPLICATION_CREDENTIALS: ${{ runner.temp }}/sa.json
+        run: |
+          npm install --no-save firebase-admin@12.7.0
+          node scripts/publicar-biblioteca.js
+      - name: Publicar site e regras
+        env:
+          GOOGLE_APPLICATION_CREDENTIALS: ${{ runner.temp }}/sa.json
+        run: npx --yes firebase-tools@13.29.1 deploy --only hosting,firestore:rules --project odonto-6c669 --non-interactive
+      - name: Apagar a credencial
+        if: always()
+        run: rm -f "$RUNNER_TEMP/sa.json"

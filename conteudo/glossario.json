@@ -1,0 +1,122 @@
+[
+ {
+  "termo": "Espaço biológico",
+  "def": "Altura ocupada pelo epitélio juncional e pela inserção conjuntiva acima da crista óssea, cerca de 2 mm."
+ },
+ {
+  "termo": "Junção mucogengival",
+  "def": "Limite entre a gengiva inserida, queratinizada, e a mucosa alveolar, móvel."
+ },
+ {
+  "termo": "Gengiva inserida",
+  "def": "Gengiva firme e aderida ao periósteo, entre a projeção do fundo do sulco e a junção mucogengival."
+ },
+ {
+  "termo": "Epitélio juncional",
+  "def": "Epitélio que une a gengiva ao dente no fundo do sulco."
+ },
+ {
+  "termo": "Profundidade de sondagem",
+  "def": "Distância da margem gengival ao fundo do sulco ou da bolsa."
+ },
+ {
+  "termo": "Nível de inserção clínica",
+  "def": "Distância da junção cemento-esmalte ao fundo da bolsa; mede a perda de inserção."
+ },
+ {
+  "termo": "Furca",
+  "def": "Área entre as raízes de um dente multirradicular."
+ },
+ {
+  "termo": "Raspagem e alisamento radicular",
+  "def": "Remoção de biofilme e cálculo da superfície da raiz, deixando-a lisa."
+ },
+ {
+  "termo": "Curetas de Gracey",
+  "def": "Curetas área-específicas, com lâmina compensada, desenhadas para cada região da boca."
+ },
+ {
+  "termo": "Gengivectomia",
+  "def": "Remoção cirúrgica da parede gengival da bolsa, com incisão em bisel externo."
+ },
+ {
+  "termo": "Bisel interno",
+  "def": "Incisão que remove o revestimento interno da bolsa, preservando a gengiva externa."
+ },
+ {
+  "termo": "Retalho de Widman modificado",
+  "def": "Retalho de acesso para raspagem que remove o revestimento da bolsa sem buscar reduzi-la."
+ },
+ {
+  "termo": "Abscesso periodontal",
+  "def": "Infecção purulenta localizada contígua a uma bolsa periodontal."
+ },
+ {
+  "termo": "Técnica de Bass",
+  "def": "Escovação sulcular com cerdas a 45° e movimento vibratório curto."
+ },
+ {
+  "termo": "Clorexidina",
+  "def": "Antisséptico de escolha no controle químico da placa; mancha dentes e altera o paladar."
+ },
+ {
+  "termo": "Vasoconstritor",
+  "def": "Substância associada ao anestésico que contrai os vasos, prolonga a anestesia e reduz a toxicidade."
+ },
+ {
+  "termo": "Felipressina",
+  "def": "Vasoconstritor não adrenérgico, análogo da vasopressina, usado com a prilocaína."
+ },
+ {
+  "termo": "Epinefrina",
+  "def": "Adrenalina: vasoconstritor de escolha para quase todos os pacientes."
+ },
+ {
+  "termo": "Metemoglobinemia",
+  "def": "Excesso de hemoglobina oxidada, que não transporta oxigênio; risco com doses altas de prilocaína."
+ },
+ {
+  "termo": "Sobredosagem relativa",
+  "def": "Dose normal que atinge nível tóxico por injeção dentro de um vaso."
+ },
+ {
+  "termo": "Bissulfito de sódio",
+  "def": "Antioxidante do vasoconstritor no tubete; fonte de sulfito."
+ },
+ {
+  "termo": "Articaína",
+  "def": "Anestésico amida com alta difusão, metabolizado também no plasma."
+ },
+ {
+  "termo": "Mepivacaína",
+  "def": "Anestésico amida com pouca vasodilatação, usado a 3% sem vasoconstritor."
+ },
+ {
+  "termo": "Bupivacaína",
+  "def": "Anestésico de longa duração, 4 vezes mais potente e cardiotóxico que a lidocaína."
+ },
+ {
+  "termo": "Analgesia preemptiva",
+  "def": "Medicação dada antes do trauma tecidual para prevenir a hiperalgesia."
+ },
+ {
+  "termo": "Analgesia preventiva",
+  "def": "Primeira dose ao fim do procedimento, antes de a dor começar."
+ },
+ {
+  "termo": "Analgesia perioperatória",
+  "def": "Regime iniciado antes do trauma e mantido no pós-operatório imediato."
+ },
+ {
+  "termo": "Hiperalgesia",
+  "def": "Aumento da sensibilidade à dor causado pela inflamação."
+ },
+ {
+  "termo": "Fator C",
+  "def": "Razão entre superfícies aderidas e livres de uma cavidade; quanto maior, maior a tensão de contração."
+ },
+ {
+  "termo": "Camada híbrida",
+  "def": "Zona de dentina infiltrada por monômeros resinosos e colágeno após o condicionamento."
+ }
+]
