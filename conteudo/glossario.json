@@ -138,5 +138,21 @@
  {
   "termo": "Trismo",
   "def": "Dificuldade de abrir a boca por espasmo dos músculos da mastigação."
+ },
+ {
+  "termo": "Plexo venoso pterigóideo",
+  "def": "Rede de veias atrás da maxila; puncioná-la no bloqueio ASP causa hematoma."
+ },
+ {
+  "termo": "Forame infraorbitário",
+  "def": "Abertura abaixo da órbita por onde sai o nervo infraorbitário; alvo do bloqueio ASA."
+ },
+ {
+  "termo": "Papila incisiva",
+  "def": "Elevação da mucosa atrás dos incisivos centrais superiores, sobre o forame incisivo."
+ },
+ {
+  "termo": "Forame palatino maior",
+  "def": "Abertura no palato, em geral distal ao 2º molar superior, por onde passa o nervo palatino maior."
  }
 ]

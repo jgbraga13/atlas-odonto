@@ -36,6 +36,19 @@
   "html": "<ul><li><strong>Cardiopata controlado:</strong> máx. 0,04 mg de epinefrina por sessão = 2 tubetes de 1:100.000 ou 4 de 1:200.000. Evitar 1:50.000. Felipressina: até 3 tubetes.</li>\n<li><strong>PA acima de 160/100 mmHg:</strong> adiar eletivos; urgência com prilocaína/felipressina (2–3 tubetes), rápido e sob sedação.</li>\n<li><strong>Gestante:</strong> até 2 tubetes por sessão; preferir lidocaína 2% com epinefrina.</li>\n<li><strong>Hipertireoidismo controlado:</strong> até 2 tubetes com epinefrina. Não controlado: adiar.</li>\n<li><strong>Alergia a sulfito:</strong> prilocaína/felipressina ou mepivacaína 3%.</li></ul>\n<p>1 tubete de 1:100.000 = 0,018 mg; de 1:200.000 = 0,009 mg.</p>"
  },
  {
+  "id": "tecnicas-maxilares",
+  "titulo": "Técnicas anestésicas maxilares",
+  "tema": "anestesia",
+  "refs": [
+   {
+    "livro": "malamed-2013",
+    "cap": "Cap. 13, Tabela 13-5",
+    "pags": "189-223"
+   }
+  ],
+  "html": "<div class=\"tbl\"><table><thead><tr><th>Técnica</th><th>Local</th><th>Agulha</th><th>Volume</th></tr></thead><tbody>\n<tr><td>Supraperiosteal</td><td>Prega sobre o ápice</td><td>Curta 27</td><td class=\"n\">0,6 mL</td></tr>\n<tr><td>ASP</td><td>Prega sobre o 2º molar; 45°/45°/45°; 16 mm</td><td>Curta 27</td><td class=\"n\">0,9–1,8 mL</td></tr>\n<tr><td>ASM</td><td>Prega sobre o 2º pré-molar</td><td>Curta/longa 27</td><td class=\"n\">0,9–1,2 mL</td></tr>\n<tr><td>Infraorbitário (ASA)</td><td>Prega sobre o 1º pré-molar → forame; ~16 mm</td><td>Longa 25/27</td><td class=\"n\">0,9–1,2 mL</td></tr>\n<tr><td>Palatino maior</td><td>1–2 mm anterior ao forame (distal ao 2º molar)</td><td>Curta 27</td><td class=\"n\">0,45–0,6 mL</td></tr>\n<tr><td>Nasopalatino</td><td>Lateral à papila incisiva; ~5 mm</td><td>Curta 27</td><td class=\"n\">≤ 0,45 mL</td></tr></tbody></table></div>\n<p><strong>Palato sem dor:</strong> tópico 2 min, pressão com haste até isquemia, injetar gotas desde a perfuração, depósito lento.</p>"
+ },
+ {
   "id": "tecnicas-mandibulares",
   "titulo": "Técnicas anestésicas mandibulares",
   "tema": "anestesia",
