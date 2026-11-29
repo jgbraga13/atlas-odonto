@@ -1,24 +1,140 @@
 <!--
 {
- "titulo": "Abertura coronária",
+ "titulo": "Abertura coronária (acesso)",
  "tema": "endodontia",
  "tipo": "Técnica",
  "nivel": 2,
- "ordem": 1,
+ "ordem": 3,
  "assuntos": [
   "abertura coronária",
-  "anatomia interna"
+  "acesso",
+  "forma de contorno",
+  "desgaste compensatório",
+  "broca Endo Z"
  ],
  "refs": [
   {
    "livro": "lopes-siqueira-2020",
-   "tipo": "consulta"
+   "tipo": "fonte",
+   "cap": "Cap. 8 · Acesso à cavidade pulpar"
   }
  ],
- "verificado": false,
+ "verificado": true,
  "modelo3d": [
   "molar"
- ]
+ ],
+ "flashcards": [
+  [
+   "Ponto de eleição nos incisivos e caninos superiores?",
+   "Na face palatina, 1 a 2 mm abaixo do cíngulo (nos inferiores, acima do cíngulo)."
+  ],
+  [
+   "Ponto de eleição nos posteriores?",
+   "Fossa central (no PM inferior, levemente para mesial)."
+  ],
+  [
+   "Brocas para a trepanação inicial?",
+   "Carbide 1557 ou esféricas diamantadas 1011 a 1014."
+  ],
+  [
+   "Direção da broca nos anteriores?",
+   "Perpendicular à face palatina/lingual no início; depois paralela ao longo eixo."
+  ],
+  [
+   "Forma de contorno de incisivo?",
+   "Triangular, com base voltada para incisal, a uns 2–3 mm da borda."
+  ],
+  [
+   "Forma de contorno do molar inferior?",
+   "Triangular ou trapezoidal, com desgaste compensatório da parede mesial."
+  ],
+  [
+   "Por onde começa a remoção do teto?",
+   "Pelo canal mais amplo: palatino nos superiores, distal nos inferiores."
+  ],
+  [
+   "Para que serve a broca de ponta inativa (Endo Z, 3081/3083)?",
+   "Remover o teto e alisar paredes sem desgastar o assoalho."
+  ]
+ ],
+ "questoes": [
+  {
+   "q": "Na abertura de um molar inferior, a remoção do teto deve começar pelo:",
+   "o": [
+    "Canal mesiovestibular",
+    "Canal mesiolingual",
+    "Canal distal",
+    "Centro do assoalho"
+   ],
+   "c": 2,
+   "e": "O canal distal é o mais amplo; a broca penetra na câmara por ali com menos risco."
+  },
+  {
+   "q": "A cárie deve ser removida antes do teto porque:",
+   "o": [
+    "Facilita a radiografia",
+    "Evita contaminar o canal e permite avaliar a restaurabilidade",
+    "Reduz a dor pós-operatória",
+    "Aumenta a retenção do isolamento"
+   ],
+   "c": 1,
+   "e": "Abrir a câmara com cárie presente leva bactérias para o canal; além disso, só sem cárie se avalia se o dente é restaurável."
+  }
+ ],
+ "prova": [
+  "Ponto de eleição: anteriores no cíngulo; posteriores na fossa central.",
+  "Teto removido por completo; assoalho preservado.",
+  "Desgaste compensatório para acesso em linha reta."
+ ],
+ "procedimento": {
+  "titulo": "Abertura coronária",
+  "instrumental": [
+   "Brocas 1557 ou esféricas diamantadas 1011–1014",
+   "Broca de ponta inativa (Endo Z / 3081 / 3083 / 4083)",
+   "Sonda endodôntica reta",
+   "Isolamento absoluto",
+   "Radiografia inicial"
+  ],
+  "checklist": [
+   "Radiografia inicial avaliada (câmara, raízes, curvaturas)",
+   "Cárie e restaurações insatisfatórias removidas",
+   "Dente restaurável",
+   "Anestesia eficaz"
+  ],
+  "etapas": [
+   {
+    "t": "Remover cárie e restaurações",
+    "txt": "Antes de abrir a câmara, eliminar todo o tecido cariado e restaurações soltas.",
+    "erro": "Abrir com cárie presente leva contaminação para o canal."
+   },
+   {
+    "t": "Ponto de eleição",
+    "txt": "Anteriores: palatina/lingual próximo ao cíngulo. Posteriores: fossa central.",
+    "erro": "Começar muito para cervical favorece perfuração vestibular nos anteriores."
+   },
+   {
+    "t": "Trepanação",
+    "txt": "Broca perpendicular à face e depois paralela ao longo eixo, rumo ao canal mais amplo, até sentir a queda na câmara.",
+    "erro": "Insistir sem sentir a queda em câmaras calcificadas pode perfurar o assoalho ou a furca."
+   },
+   {
+    "t": "Remover o teto",
+    "txt": "Com broca de ponta inativa, retirar todo o teto (começando pelo palatino nos superiores e distal nos inferiores).",
+    "erro": "Teto remanescente esconde orifícios e mancha a coroa."
+   },
+   {
+    "t": "Forma de contorno e desgaste compensatório",
+    "txt": "Dar a forma própria do grupo (triangular, ovoide, trapezoidal) e criar acesso em linha reta aos canais.",
+    "erro": "Paredes que interferem desviam a lima e geram degraus."
+   },
+   {
+    "t": "Localizar os canais",
+    "txt": "Com sonda reta, seguir as linhas do assoalho; nos molares, procurar o 4º canal.",
+    "erro": "Esquecer o MV2 ou o 2º canal distal."
+   }
+  ]
+ },
+ "atualizado": "11/2026"
 }
 -->
 <figure class="fig">
@@ -64,11 +180,21 @@
             </div>
             <figcaption><b>Fig. E1</b>Forma de contorno do acesso e posição dos orifícios. O círculo tracejado no molar superior marca o MV2, entre o MV e o palatino.</figcaption>
           </figure>
-          <ol class="steps">
-            <li><span><strong>Ponto de eleição</strong>: anteriores, na palatina/lingual logo acima do cíngulo; posteriores, na fossa central.</span></li>
-            <li><span><strong>Direção de trepanação</strong>: em anteriores, broca perpendicular à face e depois paralela ao longo eixo; em posteriores, paralela ao longo eixo, rumo ao maior canal (palatino no molar superior, distal no inferior).</span></li>
-            <li><span><strong>Remoção completa do teto</strong> da câmara, sentindo a "queda no vazio".</span></li>
-            <li><span><strong>Forma de contorno e conveniência</strong> com broca de ponta inativa (Endo-Z), sem desgastar o assoalho.</span></li>
-            <li><span><strong>Desgaste compensatório</strong> (ombro palatino nos anteriores, triângulos de dentina nos molares) para acesso em linha reta.</span></li>
-            <li><span>Localização dos canais com sonda reta/explorador endodôntico, sob isolamento absoluto.</span></li>
-          </ol>
+<ol class="steps">
+ <li><span><strong>Antes de abrir</strong>: retire toda a cárie e restaurações soltas e confirme que o dente é restaurável.</span></li>
+ <li><span><strong>Ponto de eleição</strong>: anteriores superiores 1–2 mm abaixo do cíngulo (inferiores, acima); posteriores na fossa central (PM inferior um pouco para mesial).</span></li>
+ <li><span><strong>Trepanação</strong> com broca 1557 ou esférica diamantada 1011–1014: nos anteriores, perpendicular à face e depois paralela ao longo eixo; nos posteriores, rumo ao canal mais amplo.</span></li>
+ <li><span><strong>Remoção do teto</strong> com broca de ponta inativa (Endo Z, 3081, 3083, 4083), começando pelo palatino (superiores) ou distal (inferiores).</span></li>
+ <li><span><strong>Forma de contorno</strong> e <strong>desgaste compensatório</strong> para acesso em linha reta, sem tocar o assoalho.</span></li>
+ <li><span><strong>Localização dos canais</strong> com sonda reta, sob isolamento absoluto.</span></li>
+</ol>
+<div class="tbl"><table>
+ <thead><tr><th>Grupo</th><th>Forma de contorno</th></tr></thead>
+ <tbody>
+  <tr><td>Incisivos</td><td>Triangular, base para incisal, a 2–3 mm da borda</td></tr>
+  <tr><td>Caninos</td><td>Ovoide no sentido incisocervical</td></tr>
+  <tr><td>Pré-molar superior</td><td>Ovoide, maior no sentido vestibulopalatino</td></tr>
+  <tr><td>Molar superior</td><td>Triangular irregular e ampla (MV, DV, P), incluindo a área do MV2</td></tr>
+  <tr><td>Molar inferior</td><td>Triangular ou trapezoidal, com desgaste da parede mesial</td></tr>
+ </tbody>
+</table></div>

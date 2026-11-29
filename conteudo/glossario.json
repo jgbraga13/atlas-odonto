@@ -154,5 +154,37 @@
  {
   "termo": "Forame palatino maior",
   "def": "Abertura no palato, em geral distal ao 2º molar superior, por onde passa o nervo palatino maior."
+ },
+ {
+  "termo": "Patência foraminal",
+  "def": "Manter o forame apical livre de detritos passando uma lima K fina (até #20) por ele durante o preparo."
+ },
+ {
+  "termo": "Batente apical",
+  "def": "Degrau de seção circular no fim do preparo que segura o cone e o material obturador dentro do canal."
+ },
+ {
+  "termo": "Limite CDC",
+  "def": "Junção cemento-dentina-canal, cerca de 0,5–0,7 mm aquém do forame apical."
+ },
+ {
+  "termo": "MV2",
+  "def": "Segundo canal da raiz mesiovestibular do molar superior, com entrada entre o MV e o palatino."
+ },
+ {
+  "termo": "Smear layer",
+  "def": "Camada de detritos orgânicos e minerais que as limas deixam nas paredes do canal; removida com EDTA + NaOCl."
+ },
+ {
+  "termo": "Travamento (tug-back)",
+  "def": "Resistência do cone principal à remoção quando está bem adaptado no comprimento de trabalho."
+ },
+ {
+  "termo": "Coroa-ápice",
+  "def": "Técnica de preparo em que se amplia primeiro a porção coronária e depois a apical."
+ },
+ {
+  "termo": "Radix entomolaris",
+  "def": "Raiz extra distolingual em molares inferiores."
  }
 ]

@@ -1,21 +1,141 @@
 <!--
 {
- "titulo": "Odontometria e comprimento de trabalho",
+ "titulo": "Comprimento de trabalho e patência",
  "tema": "endodontia",
  "tipo": "Técnica",
  "nivel": 2,
- "ordem": 2,
+ "ordem": 4,
  "assuntos": [
   "odontometria",
-  "comprimento de trabalho"
+  "comprimento de trabalho",
+  "patência foraminal",
+  "localizador apical",
+  "forame apical"
  ],
  "refs": [
   {
    "livro": "lopes-siqueira-2020",
-   "tipo": "consulta"
+   "tipo": "fonte",
+   "cap": "Cap. 11 · Preparo químico-mecânico · Limite apical de instrumentação e patência"
   }
  ],
- "verificado": false
+ "verificado": true,
+ "flashcards": [
+  [
+   "Qual a distância média entre o forame e o ápice radiográfico?",
+   "Cerca de 0,5 mm: o forame raramente coincide com o vértice da raiz."
+  ],
+  [
+   "Onde fica o limite CDC em relação ao forame?",
+   "Aproximadamente 0,5 a 0,7 mm aquém do forame."
+  ],
+  [
+   "Comprimento de trabalho recomendado por Lopes & Siqueira?",
+   "Em geral 1 mm aquém do ápice radiográfico (faixa de 1 a 2 mm)."
+  ],
+  [
+   "O que é patência foraminal?",
+   "Passar uma lima K fina (no máximo #20, em geral #08 a #15) pelo forame, com movimento de alargamento parcial, para mantê-lo livre de detritos."
+  ],
+  [
+   "Como se chama o comprimento usado na patência?",
+   "Comprimento de patência (até o forame)."
+  ],
+  [
+   "Como usar o localizador apical?",
+   "Combinado com a radiografia: o localizador aponta o forame e a radiografia confirma posição e trajeto."
+  ],
+  [
+   "Em polpa viva, por que alguns autores param 1–2 mm aquém?",
+   "Para preservar o coto pulpar apical."
+  ]
+ ],
+ "questoes": [
+  {
+   "q": "Lima de patência deve ter, no máximo, calibre:",
+   "o": [
+    "#08",
+    "#15",
+    "#20",
+    "#30"
+   ],
+   "c": 2,
+   "e": "Lopes & Siqueira limitam a patência a limas K de diâmetro até #20, acionadas manualmente."
+  },
+  {
+   "q": "O forame apical em geral está:",
+   "o": [
+    "Exatamente no ápice radiográfico",
+    "Cerca de 0,5 mm aquém do ápice",
+    "3 mm aquém do ápice",
+    "Além do ápice"
+   ],
+   "c": 1,
+   "e": "O forame costuma se abrir lateralmente, um pouco antes do vértice radiográfico."
+  }
+ ],
+ "prova": [
+  "CT em torno de 1 mm aquém do ápice radiográfico.",
+  "Patência com lima K fina (≤ #20) para manter o forame livre.",
+  "Localizador apical + radiografia: um complementa o outro."
+ ],
+ "comparar": [
+  {
+   "tema": "Como chegar ao comprimento de trabalho",
+   "a": {
+    "fonte": "Ensino clássico (método radiográfico)",
+    "texto": "CAD na radiografia inicial → CTP (CAD − 2 a 3 mm) → radiografia com lima → CRD (CTP + diferença) → CRT (CRD − 1 mm)."
+   },
+   "b": {
+    "fonte": "Lopes & Siqueira",
+    "texto": "Localizador eletrônico para achar o forame, confirmado por radiografia; trabalho em torno de 1 mm aquém do ápice e patência com lima fina até o forame."
+   },
+   "nota": "Os dois caminhos chegam ao mesmo alvo. Em prova, saiba as siglas do método radiográfico; na clínica, o localizador reduz erros e exposições."
+  }
+ ],
+ "procedimento": {
+  "titulo": "Odontometria e patência",
+  "instrumental": [
+   "Limas K #08, #10, #15",
+   "Cursores de silicone",
+   "Régua endodôntica",
+   "Localizador apical eletrônico",
+   "Radiografia periapical"
+  ],
+  "checklist": [
+   "Referência coronária estável escolhida e anotada",
+   "Canal irrigado e câmara sem excesso de líquido (para o localizador)",
+   "Radiografia inicial com o ápice visível"
+  ],
+  "etapas": [
+   {
+    "t": "Exploração",
+    "txt": "Lima #08 ou #10 levada passivamente no comprimento estimado (a partir da radiografia inicial).",
+    "erro": "Forçar lima fina contra resistência cria degrau."
+   },
+   {
+    "t": "Ampliação cervical",
+    "txt": "Preparar os dois terços coronários antes de medir: a lima chega ao ápice com menos interferência.",
+    "erro": "Medir com o terço cervical constrito dá leitura instável."
+   },
+   {
+    "t": "Localizador",
+    "txt": "Avançar a lima até a marca do forame e recuar para o comprimento de trabalho.",
+    "erro": "Câmara inundada ou contato com metal falseiam a leitura."
+   },
+   {
+    "t": "Radiografia",
+    "txt": "Confirmar posição da lima, trajeto e ausência de desvio.",
+    "erro": "Confiar só no localizador em canais com forame amplo ou reabsorção."
+   },
+   {
+    "t": "Patência",
+    "txt": "Entre os instrumentos, passar lima K fina até o forame com movimento de alargamento parcial.",
+    "erro": "Usar lima grossa na patência alarga e desloca o forame."
+   }
+  ]
+ },
+ "atualizado": "11/2026"
 }
 -->
 <figure class="fig">
@@ -46,11 +166,11 @@
             </div>
             <figcaption><b>Fig. E2</b>O forame apical costuma ficar aquém e lateral ao ápice radiográfico. O CRT termina cerca de 1 mm antes do forame, na região da constrição apical.</figcaption>
           </figure>
-          <ol class="steps">
-            <li><span><strong>CAD</strong> (comprimento aparente do dente): medido na radiografia de diagnóstico, da referência coronária ao ápice.</span></li>
-            <li><span><strong>CTP</strong> (comprimento de trabalho provisório) = CAD − 2 a 3 mm. Lima com cursor nesse comprimento.</span></li>
-            <li><span><strong>Radiografia de odontometria</strong>: mede-se a diferença entre a ponta da lima e o ápice radiográfico.</span></li>
-            <li><span><strong>CRD</strong> (comprimento real do dente) = CTP + diferença.</span></li>
-            <li><span><strong>CRT</strong> (comprimento real de trabalho) = CRD − 1 mm (ajustes de 0,5–2 mm conforme a escola e o diagnóstico).</span></li>
-          </ol>
-          <p>O <strong>localizador apical eletrônico</strong> indica o forame (leitura "0.0" ou "Apex"); recua-se a partir dele para estabelecer o CRT. A referência coronária deve ser estável e anotada na ficha.</p>
+<p>O <strong>forame apical</strong> raramente coincide com o ápice radiográfico: em média fica a 0,5 mm dele, e o limite cemento-dentina-canal (CDC) fica cerca de 0,5–0,7 mm aquém do forame. Por isso o trabalho termina um pouco antes do ápice visto na radiografia.</p>
+<ul>
+ <li><strong>Comprimento de trabalho</strong>: em torno de 1 mm aquém do ápice radiográfico (1–2 mm). Em polpa viva, alguns preferem parar 1–2 mm aquém para preservar o coto pulpar.</li>
+ <li><strong>Localizador apical</strong> indica o forame; a radiografia confirma trajeto e posição. Usar os dois juntos.</li>
+ <li><strong>Patência foraminal</strong>: lima K fina (no máximo #20; em geral #08–#15) passada até o forame, no <em>comprimento de patência</em>, para impedir o acúmulo de detritos e permitir que o irrigante alcance o final do canal.</li>
+ <li>Antes de medir, ampliar o terço cervical (instrumentação segmentada: dois terços coronários primeiro, terço apical depois).</li>
+</ul>
+<p><strong>Método radiográfico clássico</strong> (cobrado em prova): CAD → CTP (CAD − 2 a 3 mm) → radiografia com lima → CRD = CTP + diferença → CRT = CRD − 1 mm.</p>

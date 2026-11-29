@@ -126,5 +126,41 @@
    }
   ],
   "html": "<div class=\"tbl\"><table><thead><tr><th>Fármaco</th><th>Dose</th><th>Intervalo</th></tr></thead><tbody>\n<tr><td>Dipirona</td><td class=\"n\">500 mg–1 g</td><td class=\"n\">4 h</td></tr><tr><td>Paracetamol</td><td class=\"n\">500–750 mg</td><td class=\"n\">6 h</td></tr>\n<tr><td>Ibuprofeno (analgésico)</td><td class=\"n\">200 mg</td><td class=\"n\">6 h</td></tr><tr><td>Paracetamol + codeína</td><td class=\"n\">500 + 30 mg</td><td class=\"n\">6 h</td></tr><tr><td>Tramadol</td><td class=\"n\">50 mg</td><td class=\"n\">8 h</td></tr></tbody></table></div>\n<p><strong>Cirurgias invasivas:</strong> dexametasona 4–8 mg 1 h antes; dipirona 1 g ao final e 500 mg a cada 4 h por 24 h; se a dor persistir, nimesulida 100 mg ou cetorolaco 10 mg SL a cada 12 h, máx. 48 h.</p>"
+ },
+ {
+  "id": "endo-diagnostico",
+  "titulo": "Diagnóstico pulpar em 1 minuto",
+  "tema": "endodontia",
+  "refs": [
+   {
+    "livro": "lopes-siqueira-2020",
+    "cap": "Cap. 5 · 5.1"
+   }
+  ],
+  "html": "<div class=\"tbl\"><table><thead><tr><th>Quadro</th><th>Chave</th><th>Conduta</th></tr></thead><tbody><tr><td>Polpa normal</td><td>Frio some em 1–2 s</td><td>—</td></tr><tr><td>Pulpite reversível</td><td>Dor provocada, passa em segundos</td><td>Remover causa e restaurar</td></tr><tr><td>Irreversível sintomática</td><td>Dor espontânea ou prolongada; calor piora, frio alivia</td><td>Pulpotomia / pulpectomia</td></tr><tr><td>Necrose</td><td>Sem resposta aos testes</td><td>Canal infectado</td></tr><tr><td>Abscesso crônico</td><td>Fístula, pouca dor</td><td>Tratamento do canal</td></tr><tr><td>Abscesso agudo</td><td>Edema, dor, ± febre</td><td>Drenagem + canal</td></tr></tbody></table></div>"
+ },
+ {
+  "id": "endo-irrigantes",
+  "titulo": "Irrigantes e medicação intracanal",
+  "tema": "endodontia",
+  "refs": [
+   {
+    "livro": "lopes-siqueira-2020",
+    "cap": "Cap. 14 · 14.2; Cap. 15"
+   }
+  ],
+  "html": "<div class=\"tbl\"><table><thead><tr><th>Substância</th><th>Uso</th><th>Atenção</th></tr></thead><tbody><tr><td>NaOCl 0,5–6%</td><td>Dissolve tecido, antimicrobiano</td><td>Extravasamento = acidente; ação ↑ com calor</td></tr><tr><td>EDTA 17%</td><td>Remove smear layer (10 mL, depois 10 mL NaOCl)</td><td>Não é antimicrobiano relevante</td></tr><tr><td>Clorexidina 2%</td><td>Antimicrobiana, pH 5,5–7</td><td>Não dissolve tecido; não misturar com NaOCl</td></tr><tr><td>Ca(OH)₂</td><td>Medicação entre sessões (pH ~12,8)</td><td>Renovar se o selamento cair</td></tr><tr><td>Corticosteroide</td><td>Dor inflamatória (pulpite)</td><td>Não substitui o preparo</td></tr></tbody></table></div>"
+ },
+ {
+  "id": "endo-numeros",
+  "titulo": "Números da endodontia",
+  "tema": "endodontia",
+  "refs": [
+   {
+    "livro": "lopes-siqueira-2020",
+    "cap": "Caps. 7, 11, 16, 20"
+   }
+  ],
+  "html": "<ul><li>Forame ~0,5 mm do ápice radiográfico; CDC 0,5–0,7 mm aquém do forame.</li><li>CT ~1 mm aquém do ápice; obturação 0–1 mm aquém tem melhor resultado.</li><li>Patência: lima K até #20 (em geral #08–#15).</li><li>Espaçador 2–3 mm aquém do CT.</li><li>Canal exposto à saliva: recontamina em 30–48 dias (in vitro).</li><li>MV2 entre MV e P; mesiais do 1º molar inferior com forame único em ~45%.</li><li>Ibuprofeno 400–600 mg 6/6 h após urgência.</li></ul>"
  }
 ]
