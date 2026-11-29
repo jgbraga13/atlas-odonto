@@ -125,5 +125,33 @@
    "cirurgia"
   ],
   "abnt": "HUPP, J. R.; ELLIS III, E.; TUCKER, M. R. Contemporary oral and maxillofacial surgery. 7. ed. St. Louis: Elsevier, 2018."
+ },
+ {
+  "id": "mondelli-2017",
+  "tipo": "livro",
+  "titulo": "Fundamentos de Dentística Operatória",
+  "autores": "José Mondelli",
+  "edicao": "2. ed.",
+  "editora": "Santos",
+  "cidade": "Rio de Janeiro",
+  "ano": 2017,
+  "temas": [
+   "dentistica"
+  ],
+  "abnt": "MONDELLI, J. Fundamentos de dentística operatória. 2. ed. Rio de Janeiro: Santos, 2017."
+ },
+ {
+  "id": "hirata-2012",
+  "tipo": "livro",
+  "titulo": "Tips: claves en odontología estética",
+  "autores": "Ronaldo Hirata",
+  "edicao": "",
+  "editora": "Editorial Médica Panamericana",
+  "cidade": "Buenos Aires",
+  "ano": 2012,
+  "temas": [
+   "dentistica"
+  ],
+  "abnt": "HIRATA, R. Tips: claves en odontología estética. Buenos Aires: Médica Panamericana, 2012."
  }
 ]
