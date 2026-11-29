@@ -36,6 +36,19 @@
   "html": "<ul><li><strong>Cardiopata controlado:</strong> máx. 0,04 mg de epinefrina por sessão = 2 tubetes de 1:100.000 ou 4 de 1:200.000. Evitar 1:50.000. Felipressina: até 3 tubetes.</li>\n<li><strong>PA acima de 160/100 mmHg:</strong> adiar eletivos; urgência com prilocaína/felipressina (2–3 tubetes), rápido e sob sedação.</li>\n<li><strong>Gestante:</strong> até 2 tubetes por sessão; preferir lidocaína 2% com epinefrina.</li>\n<li><strong>Hipertireoidismo controlado:</strong> até 2 tubetes com epinefrina. Não controlado: adiar.</li>\n<li><strong>Alergia a sulfito:</strong> prilocaína/felipressina ou mepivacaína 3%.</li></ul>\n<p>1 tubete de 1:100.000 = 0,018 mg; de 1:200.000 = 0,009 mg.</p>"
  },
  {
+  "id": "tecnicas-mandibulares",
+  "titulo": "Técnicas anestésicas mandibulares",
+  "tema": "anestesia",
+  "refs": [
+   {
+    "livro": "malamed-2013",
+    "cap": "Cap. 14 · Técnicas de anestesia mandibular",
+    "pags": "225-251"
+   }
+  ],
+  "html": "<div class=\"tbl\"><table><thead><tr><th>Técnica</th><th>Agulha</th><th>Profund.</th><th>Volume</th><th>Asp. +</th></tr></thead><tbody>\n<tr><td>BNAI</td><td>Longa 25</td><td class=\"n\">20–25 mm (osso)</td><td class=\"n\">1,5 mL</td><td class=\"n\">10–15%</td></tr>\n<tr><td>Bucal</td><td>Longa 25/27</td><td class=\"n\">1–4 mm</td><td class=\"n\">0,3 mL</td><td class=\"n\">0,7%</td></tr>\n<tr><td>Gow-Gates</td><td>Longa 25/27</td><td class=\"n\">~25 mm (côndilo)</td><td class=\"n\">1,8 mL</td><td class=\"n\">~2%</td></tr>\n<tr><td>Vazirani-Akinosi</td><td>Longa 25</td><td class=\"n\">25 mm (sem osso)</td><td class=\"n\">1,5–1,8 mL</td><td class=\"n\">&lt; 10%</td></tr>\n<tr><td>Mentual / incisivo</td><td>Curta 27</td><td class=\"n\">5–6 mm</td><td class=\"n\">0,6 mL</td><td class=\"n\">5,7%</td></tr></tbody></table></div>\n<ul><li><strong>BNAI:</strong> incisura coronoide → rafe pterigomandibular, 6–10 mm acima do plano oclusal, a 3/4 da distância; seringa sobre os pré-molares do lado oposto.</li>\n<li><strong>Gow-Gates:</strong> boca bem aberta, distal ao 2º molar superior na cúspide mesiopalatina, alinhado ao trago.</li>\n<li><strong>Vazirani-Akinosi:</strong> boca fechada, junção mucogengival dos molares superiores, paralelo ao plano oclusal superior.</li>\n<li><strong>Incisivo:</strong> mentual + 2 min de pressão.</li></ul>"
+ },
+ {
   "id": "curetas-gracey",
   "titulo": "Curetas Gracey",
   "tema": "periodontia",

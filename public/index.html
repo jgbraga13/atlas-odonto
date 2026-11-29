@@ -198,11 +198,16 @@ footer p{margin:0 0 8px}
 
 @media (max-width: 900px){
   .shell{grid-template-columns:minmax(0,1fr);gap:18px;padding-block:14px 48px}
-  .side{position:static;max-height:none;overflow:visible;padding:0}
-  .side h4,.toc-wrap{display:none}
-  .disc-nav{flex-direction:row;overflow-x:auto;margin:0;padding-bottom:4px;gap:6px;scrollbar-width:none}
-  .disc-nav a{white-space:nowrap;border:1px solid var(--line);background:var(--surface)}
-  .disc-nav .pc{display:none}
+  /* menu lateral vira gaveta */
+  .side{position:fixed;top:0;bottom:0;left:0;z-index:50;width:min(320px,86vw);max-height:none;overflow-y:auto;background:var(--surface);
+    padding:calc(env(safe-area-inset-top,0px) + 18px) 14px calc(env(safe-area-inset-bottom,0px) + 90px) max(16px,env(safe-area-inset-left,0px));
+    transform:translateX(-105%);transition:transform .22s ease;box-shadow:0 0 40px -10px rgba(0,0,0,.5)}
+  body.menu-aberto .side{transform:none}
+  body.menu-aberto .scrim{display:block}
+  .toc-wrap{display:none}
+  .b-menu{display:inline-grid}
+  .tabbar{display:grid}
+  main{padding-bottom:70px}
   .calc{grid-template-columns:minmax(0,1fr)}
   .t-head h3{font-size:1.35rem}
 }
@@ -389,7 +394,23 @@ a.btn{text-decoration:none;display:inline-block}
 .v3d-cut input{accent-color:var(--acc);width:100%}
 .v3d-cut b{font:500 .78rem var(--font-m)}
 @media (max-width:760px){.v3d{grid-template-columns:minmax(0,1fr)}.v3d-stage{aspect-ratio:1/1}}
-@media (max-width:900px){#nav-temas,.side ul + ul{display:flex;flex-direction:row;overflow-x:auto;gap:6px;margin:0}.side .sep{display:none}}
+/* ---- celular: botão de menu, fundo escurecido e barra inferior ---- */
+.b-menu{display:none;place-items:center;width:40px;height:40px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;flex:none}
+.b-menu svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round}
+.scrim{display:none;position:fixed;inset:0;z-index:45;background:rgba(0,0,0,.45)}
+.tabbar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:30;grid-template-columns:repeat(5,1fr);background:var(--surface);border-top:1px solid var(--line);
+  padding:6px max(8px,env(safe-area-inset-right,0px)) calc(env(safe-area-inset-bottom,0px) + 6px) max(8px,env(safe-area-inset-left,0px))}
+.tabbar a,.tabbar button{all:unset;cursor:pointer;display:grid;justify-items:center;gap:2px;font:600 .68rem var(--font-b);color:var(--muted);padding:4px 0;text-align:center}
+.tabbar svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tabbar a[aria-current="page"]{color:var(--c-farm)}
+.tabbar a:focus-visible,.tabbar button:focus-visible{outline:2px solid var(--c-farm);border-radius:8px}
+@media (max-width:900px){
+  .b-menu{display:inline-grid}
+  .tabbar{display:grid}
+  body.menu-aberto .scrim{display:block}
+  .top-in{gap:10px 12px}
+  .brand{margin-right:auto}
+}
 
 /* ---- estudo ---- */
 .hoje{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:18px}
@@ -563,6 +584,7 @@ fieldset{border:0;padding:0;margin:0}
 <div id="s-app" hidden>
 <header class="top">
   <div class="top-in">
+    <button class="b-menu" type="button" id="b-menu" aria-label="Abrir menu" aria-controls="menu-lateral" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
     <a class="brand" href="#inicio" aria-label="Atlas Odonto, início"><svg><use href="#logo"/></svg><span><b>Atlas Odonto</b><small>Biblioteca de consulta</small></span></a>
     <label class="search" for="q">
       <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
@@ -576,7 +598,8 @@ fieldset{border:0;padding:0;margin:0}
 </header>
 
 <div class="shell">
-  <aside class="side">
+  <div class="scrim" id="scrim"></div>
+  <aside class="side" id="menu-lateral" aria-label="Menu">
     <h4>Navegar</h4>
     <ul class="disc-nav" id="nav-main">
       <li><a href="#inicio" data-v="inicio" style="--c:var(--ink)"><span class="ring"></span>Início</a></li>
@@ -686,6 +709,13 @@ fieldset{border:0;padding:0;margin:0}
     </footer>
   </main>
 </div>
+<nav class="tabbar" aria-label="Atalhos">
+  <a href="#inicio" data-v="inicio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Início</a>
+  <a href="#revisar" data-v="revisar"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="14" height="14" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/></svg>Flashcards</a>
+  <a href="#simulado" data-v="simulado"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11l2 2 4-4"/><rect x="4" y="3" width="16" height="18" rx="2"/></svg>Simulados</a>
+  <a href="#procedimentos" data-v="procedimentos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h10M4 12h16M4 18h12"/><circle cx="18" cy="6" r="2"/></svg>Procedim.</a>
+  <button type="button" id="b-menu2" aria-label="Abrir menu completo" aria-controls="menu-lateral"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>Menu</button>
+</nav>
 </div>
 
 <script src="viewer3d.js" defer></script>

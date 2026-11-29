@@ -118,5 +118,25 @@
  {
   "termo": "Camada híbrida",
   "def": "Zona de dentina infiltrada por monômeros resinosos e colágeno após o condicionamento."
+ },
+ {
+  "termo": "BNAI",
+  "def": "Bloqueio do nervo alveolar inferior: anestesia os dentes inferiores de um lado até a linha média."
+ },
+ {
+  "termo": "Rafe pterigomandibular",
+  "def": "Prega de tecido mole entre a mandíbula e a maxila, usada como referência posterior no BNAI."
+ },
+ {
+  "termo": "Incisura coronoide",
+  "def": "Maior concavidade da borda anterior do ramo da mandíbula; referência de altura no BNAI."
+ },
+ {
+  "termo": "Forame mentual",
+  "def": "Abertura na face vestibular da mandíbula, em geral no ápice do 2º pré-molar, por onde sai o nervo mentual."
+ },
+ {
+  "termo": "Trismo",
+  "def": "Dificuldade de abrir a boca por espasmo dos músculos da mastigação."
  }
 ]

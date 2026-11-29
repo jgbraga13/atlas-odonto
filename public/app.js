@@ -190,7 +190,7 @@ function navTemas() {
 }
 function marcaNav() {
   const h = (location.hash || '#inicio').slice(1);
-  document.querySelectorAll('.side a[data-v]').forEach(a => {
+  document.querySelectorAll('.side a[data-v], .tabbar a[data-v]').forEach(a => {
     const v = a.dataset.v, on = h === v || (!v.includes('/') && h.startsWith(v + '/')) || (v === 'livros' && h.startsWith('livro/')) || (v === 'assuntos' && h.startsWith('assunto/'))
       || (v.startsWith('tema/') && h.startsWith('resumo/') && IX.r.get(h.slice(7))?.tema === v.slice(5));
     on ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current');
@@ -395,7 +395,15 @@ function render() {
   const nd = $('n-dev'); if (nd) { const n = E.contagens().devidos; nd.textContent = n ? n : ''; }
   marcaNav();
 }
-function route() { if ($('q').value) $('q').value = ''; render(); window.scrollTo(0, 0); }
+function route() { fecharMenu(); if ($('q').value) $('q').value = ''; render(); window.scrollTo(0, 0); }
+
+/* ---------- menu lateral no celular ---------- */
+function abrirMenu() { document.body.classList.add('menu-aberto'); $('b-menu').setAttribute('aria-expanded', 'true'); }
+function fecharMenu() { document.body.classList.remove('menu-aberto'); $('b-menu').setAttribute('aria-expanded', 'false'); }
+['b-menu', 'b-menu2'].forEach(id => $(id).addEventListener('click', () => document.body.classList.contains('menu-aberto') ? fecharMenu() : abrirMenu()));
+$('scrim').addEventListener('click', fecharMenu);
+$('menu-lateral').addEventListener('click', ev => { if (ev.target.closest('a')) fecharMenu(); });
+document.addEventListener('keydown', ev => { if (ev.key === 'Escape') fecharMenu(); });
 window.addEventListener('hashchange', () => { if (!$('s-app').hidden) route(); });
 
 /* ---------- perfil ---------- */
