@@ -210,5 +210,25 @@
  {
   "termo": "Neuropraxia",
   "def": "Lesão nervosa mais leve: bloqueio temporário por compressão, com recuperação completa."
+ },
+ {
+  "termo": "Abfração",
+  "def": "Lesão cervical em cunha causada pela flexão da coroa sob cargas oclusais excêntricas."
+ },
+ {
+  "termo": "Erosão dental",
+  "def": "Perda de estrutura por ácidos não bacterianos (pH abaixo de 5,5)."
+ },
+ {
+  "termo": "Grau de conversão",
+  "def": "Proporção de ligações duplas dos monômeros convertidas em ligações simples durante a polimerização."
+ },
+ {
+  "termo": "Terapia pulpar indireta",
+  "def": "Remoção seletiva da cárie no fundo da cavidade, com selamento, para preservar a vitalidade pulpar."
+ },
+ {
+  "termo": "Teoria hidrodinâmica",
+  "def": "Explicação da hipersensibilidade: o movimento do fluido nos túbulos dentinários expostos excita as fibras nervosas."
  }
 ]

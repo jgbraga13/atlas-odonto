@@ -7,28 +7,103 @@
  "ordem": 3,
  "assuntos": [
   "resina composta",
+  "fotoativação",
+  "fator C",
   "técnica incremental",
-  "fator C"
+  "canforoquinona",
+  "LED"
  ],
  "refs": [
   {
    "livro": "pereira-dentistica",
-   "tipo": "consulta"
+   "tipo": "fonte",
+   "cap": "Cap. 13 · Princípios físico-químicos da fotoativação",
+   "pags": "235-251"
+  },
+  {
+   "livro": "pereira-dentistica",
+   "tipo": "fonte",
+   "cap": "Cap. 7 · Preparo cavitário para restaurações diretas",
+   "pags": "140-146"
+  },
+  {
+   "livro": "pereira-dentistica",
+   "tipo": "consulta",
+   "cap": "Cap. 14 · Restaurações em dentes vitais e tratados endodonticamente"
   }
  ],
- "verificado": false
+ "verificado": true,
+ "flashcards": [
+  [
+   "O que é grau de conversão?",
+   "A proporção de ligações duplas dos monômeros que viram ligações simples no polímero."
+  ],
+  [
+   "Fotoiniciador mais comum e seu pico de absorção?",
+   "Canforoquinona, em torno de 470 nm (luz azul)."
+  ],
+  [
+   "Energia de referência para polimerizar uma resina?",
+   "Cerca de 16 J/cm² (a literatura varia de 12 a 36 J/cm²)."
+  ],
+  [
+   "Como calcular o tempo de fotoativação?",
+   "Energia (J/cm²) ÷ densidade de potência do aparelho (W/cm²). Ex.: 16 J/cm² com 800 mW/cm² ≈ 20 s."
+  ],
+  [
+   "Aparelho de 1000 mW/cm² tem fótons mais potentes que um de 100 mW/cm²?",
+   "Não: no mesmo comprimento de onda os fótons têm a mesma energia; muda a quantidade por tempo."
+  ],
+  [
+   "Por que aferir o fotopolimerizador?",
+   "Lâmpadas, filtros e ponteiras se degradam e a potência cai, deixando a resina subpolimerizada."
+  ],
+  [
+   "Vantagem do LED sobre a halógena?",
+   "Espectro concentrado na faixa da canforoquinona, menos calor e maior durabilidade."
+  ]
+ ],
+ "questoes": [
+  {
+   "q": "Um aparelho emite 400 mW/cm². Para atingir 16 J/cm², o tempo é:",
+   "o": [
+    "10 s",
+    "20 s",
+    "40 s",
+    "80 s"
+   ],
+   "c": 2,
+   "e": "16 J/cm² ÷ 0,4 W/cm² = 40 s."
+  },
+  {
+   "q": "Aumentar muito a dose de energia além do necessário:",
+   "o": [
+    "Aumenta a conversão de forma linear",
+    "Não aumenta a conversão de forma linear",
+    "Reduz a contração",
+    "Dispensa o adesivo"
+   ],
+   "c": 1,
+   "e": "A partir de certa dose, o ganho de conversão é pequeno."
+  }
+ ],
+ "prova": [
+  "Canforoquinona ~470 nm; energia ~16 J/cm².",
+  "Tempo = energia ÷ potência do aparelho.",
+  "Fator C alto e cavidades grandes = mais tensão de contração."
+ ],
+ "atualizado": "11/2026"
 }
 -->
 <ol class="steps">
-            <li><span>Profilaxia, <strong>seleção de cor</strong> com o dente úmido, registro dos contatos oclusais com carbono.</span></li>
-            <li><span>Anestesia e <strong>isolamento absoluto</strong>.</span></li>
-            <li><span>Preparo conservador, remoção seletiva de tecido cariado e proteção do complexo dentino-pulpar, se necessária.</span></li>
-            <li><span>Protocolo adesivo conforme o sistema e fotoativação.</span></li>
-            <li><span><strong>Inserção incremental</strong>: incrementos de até 2 mm, oblíquos, cada um tocando no máximo duas paredes. Fotoativar cada incremento (≈ 20 s, conforme o fabricante).</span></li>
-            <li><span>Acabamento com pontas diamantadas finas/multilaminadas, discos e tiras de lixa. Ajuste oclusal após remover o isolamento.</span></li>
-            <li><span>Polimento com borrachas e pastas (na mesma sessão ou em sessão posterior).</span></li>
-          </ol>
-          <figure class="fig">
+ <li><span>Profilaxia, <strong>seleção de cor</strong> com o dente úmido e registro dos contatos oclusais.</span></li>
+ <li><span>Anestesia e <strong>isolamento absoluto</strong>.</span></li>
+ <li><span>Preparo conservador: remoção da cárie e acabamento das margens de esmalte, ângulos arredondados, sem bisel em posteriores.</span></li>
+ <li><span>Proteção do complexo dentino-pulpar se necessária e protocolo adesivo.</span></li>
+ <li><span><strong>Inserção incremental</strong>: camadas de até 2 mm, cada uma tocando o mínimo de paredes, para reduzir a tensão de contração. Fotoativar cada camada com a energia adequada.</span></li>
+ <li><span>Acabamento, ajuste oclusal e polimento.</span></li>
+</ol>
+<figure class="fig">
             <div class="fig-art">
               <svg viewBox="0 0 640 300" role="img" aria-label="Corte de cavidade Classe I preenchida por quatro incrementos oblíquos sob o fotopolimerizador">
                 <path class="dentin" d="M164 190 Q260 204 356 190 L340 296 L300 296 L282 222 Q260 210 238 222 L220 296 L180 296 Z"/>
@@ -59,5 +134,13 @@
             </div>
             <figcaption><b>Fig. D3</b>Corte vestíbulo-lingual de uma Classe I. A ordem numérica é a ordem de inserção.</figcaption>
           </figure>
-          <h4>Fator de configuração cavitária (fator C)</h4>
-          <p>Razão entre superfícies aderidas e livres. Quanto maior, maior a tensão de contração de polimerização na interface (fendas, sensibilidade, infiltração). Classe I = 5; Classe II ≈ 2; Classe IV ≈ 0,5. As resinas <strong>bulk fill</strong> permitem incrementos de 4–5 mm por terem menor contração e maior profundidade de polimerização.</p>
+<h4>Fotoativação</h4>
+<ul>
+ <li>A luz excita a <strong>canforoquinona</strong> (pico ~470 nm), que com uma amina gera radicais livres e inicia a polimerização. A fração de ligações convertidas é o <strong>grau de conversão</strong>.</li>
+ <li>O que importa é a <strong>energia</strong> entregue: densidade de potência × tempo. Referência de ~16 J/cm² (12–36 J/cm² na literatura). Ex.: 800 mW/cm² × 20 s = 16 J/cm².</li>
+ <li>Sem conhecer a potência do aparelho não dá para saber o tempo certo: aferir com radiômetro e trocar componentes gastos.</li>
+ <li><strong>Halógena</strong>: espectro largo, aquece e perde eficiência com o uso. <strong>LED</strong>: espectro estreito na faixa da canforoquinona, mais durável; alguns fotoiniciadores alternativos exigem LEDs de espectro ampliado.</li>
+ <li>Modos de irradiação (contínuo, gradual/soft-start, rampa, pulso tardio) tentam reduzir a tensão de contração sem perder conversão.</li>
+</ul>
+<h4>Fator de configuração cavitária (fator C)</h4>
+<p>Razão entre superfícies aderidas e livres. Quanto maior, maior a tensão de contração na interface (fendas, sensibilidade, infiltração). Classe I ≈ 5; Classe IV ≈ 0,5. Resinas <strong>bulk fill</strong> permitem incrementos maiores (4–5 mm) por contraírem menos e polimerizarem mais fundo.</p>
