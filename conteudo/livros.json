@@ -153,5 +153,19 @@
    "dentistica"
   ],
   "abnt": "HIRATA, R. Tips: claves en odontología estética. Buenos Aires: Médica Panamericana, 2012."
+ },
+ {
+  "id": "guedes-pinto-2016",
+  "tipo": "livro",
+  "titulo": "Odontopediatria",
+  "autores": "Antonio Carlos Guedes-Pinto (org.)",
+  "edicao": "9. ed.",
+  "editora": "Santos",
+  "cidade": "São Paulo",
+  "ano": 2016,
+  "temas": [
+   "odontopediatria"
+  ],
+  "abnt": "GUEDES-PINTO, A. C. (org.). Odontopediatria. 9. ed. São Paulo: Santos, 2016."
  }
 ]

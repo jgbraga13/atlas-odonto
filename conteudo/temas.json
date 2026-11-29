@@ -34,5 +34,11 @@
   "nome": "Farmacologia",
   "cor": "--c-farm",
   "descricao": "Analgesia, antibióticos, sedação, pacientes especiais e prescrição."
+ },
+ {
+  "id": "odontopediatria",
+  "nome": "Odontopediatria",
+  "cor": "--c-ped, #C2410C",
+  "descricao": "Desenvolvimento das dentições, manejo da criança, flúor, anestesia e terapia pulpar em decíduos."
  }
 ]
