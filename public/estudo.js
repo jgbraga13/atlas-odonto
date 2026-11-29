@@ -22,7 +22,9 @@ export function instalarEstudo(C) {
   }
   const srs = () => P().srs || {};
   const devidos = () => cartoes().filter(c => { const s = srs()[c.id]; return s && s.d <= hoje(); });
-  const novos = () => cartoes().filter(c => !srs()[c.id] && C.revisados().has(c.r.id));
+  // Cartões ainda não estudados: primeiro os dos resumos já revisados, depois os demais.
+  const novos = () => cartoes().filter(c => !srs()[c.id])
+    .sort((a, b) => (C.revisados().has(b.r.id) ? 1 : 0) - (C.revisados().has(a.r.id) ? 1 : 0));
   const glossario = () => C.BIB().glossario || [];
   const fichas = () => C.BIB().fichas || [];
 
@@ -33,7 +35,7 @@ export function instalarEstudo(C) {
     const ult = P().ultimoResumo && C.IX.r.get(P().ultimoResumo);
     const pl = P().plano, hojeItens = pl ? itensDoPlano(pl).find(d => d.data === hoje()) : null;
     return `<div class="hoje">
-      <a class="hcard" href="#revisar"><small>Revisão de hoje</small><b>${dv + Math.min(nv, 20)}</b><span>${dv} cartões vencidos · ${nv} novos</span></a>
+      <a class="hcard" href="#revisar"><small>Revisão de hoje</small><b>${dv + Math.min(nv, 20)}</b><span>${dv} para revisar · ${Math.min(nv, 20)} novos hoje</span></a>
       <a class="hcard" href="#simulado"><small>Simulado</small><b>${questoes().length}</b><span>questões disponíveis</span></a>
       ${hojeItens ? `<a class="hcard" href="#plano"><small>Plano de hoje</small><b>${hojeItens.ids.length}</b><span>passos até a prova de ${esc(fmtD(pl.data))}</span></a>`
         : `<a class="hcard" href="#plano"><small>Plano de estudos</small><b>+</b><span>Defina a data da sua prova</span></a>`}
@@ -49,7 +51,7 @@ export function instalarEstudo(C) {
     const rid = arg || '';
     let fila = rid ? cartoes(rid) : [...devidos(), ...novos().slice(0, 20)];
     if (!fila.length) return `${titulo('Revisão espaçada', 'Flashcards')}
-      <div class="cta"><div class="txt"><small>Tudo em dia</small><b>Nenhum cartão para revisar agora.</b><span>Os cartões aparecem aqui depois que você marca um resumo como revisado e voltam em 1, 3, 7, 15 e 30 dias.</span></div><a class="btn" href="#inicio">Voltar</a></div>`;
+      <div class="cta"><div class="txt"><small>Tudo em dia</small><b>Nenhum cartão para revisar agora.</b><span>Você já estudou todos os cartões disponíveis. Cada um volta em 1, 3, 7, 15 ou 30 dias, conforme você respondeu.</span></div><a class="btn" href="#inicio">Voltar</a></div>`;
     fila = fila.sort(() => Math.random() - .5);
     sessao = { fila, i: 0, virado: false, certos: 0, rid };
     return `${titulo('Revisão espaçada', rid ? 'Flashcards: ' + C.IX.r.get(rid).titulo : 'Flashcards de hoje')}<div id="fc"></div>`;
