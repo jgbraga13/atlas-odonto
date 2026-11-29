@@ -162,5 +162,31 @@
    }
   ],
   "html": "<ul><li>Forame ~0,5 mm do ápice radiográfico; CDC 0,5–0,7 mm aquém do forame.</li><li>CT ~1 mm aquém do ápice; obturação 0–1 mm aquém tem melhor resultado.</li><li>Patência: lima K até #20 (em geral #08–#15).</li><li>Espaçador 2–3 mm aquém do CT.</li><li>Canal exposto à saliva: recontamina em 30–48 dias (in vitro).</li><li>MV2 entre MV e P; mesiais do 1º molar inferior com forame único em ~45%.</li><li>Ibuprofeno 400–600 mg 6/6 h após urgência.</li></ul>"
+ },
+ {
+  "id": "infeccao-antibiotico",
+  "titulo": "Infecção odontogênica: antibiótico empírico",
+  "tema": "cirurgia",
+  "refs": [
+   {
+    "livro": "navarro-cirugia",
+    "cap": "Cap. 6 · Tablas IV e V",
+    "pags": "100-101"
+   }
+  ],
+  "html": "<div class=\"tbl\"><table><thead><tr><th>Situação</th><th>1ª escolha</th><th>Alternativa</th></tr></thead><tbody><tr><td>Precoce (≤ 3 dias)</td><td>Amoxicilina + clavulanato 500–875 mg 8/8 h</td><td>Clindamicina 150–450 mg 6/6 h · cefalexina</td></tr><tr><td>Tardia (&gt; 3 dias)</td><td>Clindamicina</td><td>Amoxicilina-clavulanato · penicilina + metronidazol 500 mg</td></tr><tr><td>Grave (IV)</td><td>Clindamicina + ciprofloxacino</td><td>Amoxicilina-clavulanato 1 g 8/8 h IV</td></tr></tbody></table></div><p>Duração de 7 a 10 dias. Sem melhora em 24–36 h, trocar. Antibiótico não substitui drenagem e remoção da causa.</p>"
+ },
+ {
+  "id": "espacos-faciais",
+  "titulo": "Espaços faciais: de onde vem a infecção",
+  "tema": "cirurgia",
+  "refs": [
+   {
+    "livro": "navarro-cirugia",
+    "cap": "Cap. 6 · Tabla III",
+    "pags": "93-99"
+   }
+  ],
+  "html": "<ul><li><strong>Canino</strong>: canino superior → sulco nasogeniano apagado.</li><li><strong>Bucal</strong>: molares → bochecha de trompetista.</li><li><strong>Submentoniano</strong>: incisivos inferiores.</li><li><strong>Sublingual</strong>: molares inferiores, ápice acima do milo-hióideo.</li><li><strong>Submandibular</strong>: 2º/3º molares inferiores, ápice abaixo do milo-hióideo.</li><li><strong>Pterigomandibular / submassetérico</strong>: 3º molar inferior → trismo.</li><li><strong>Ludwig</strong>: submandibular + sublingual + submentoniano bilateral → via aérea.</li></ul>"
  }
 ]

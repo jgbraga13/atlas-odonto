@@ -186,5 +186,29 @@
  {
   "termo": "Radix entomolaris",
   "def": "Raiz extra distolingual em molares inferiores."
+ },
+ {
+  "termo": "Angina de Ludwig",
+  "def": "Celulite bilateral dos espaços submandibular, sublingual e submentoniano, com risco de obstrução da via aérea."
+ },
+ {
+  "termo": "Celulite facial",
+  "def": "Fase inicial e difusa da infecção dos tecidos moles, sem pus formado."
+ },
+ {
+  "termo": "Odontossecção",
+  "def": "Divisão do dente com broca para removê-lo em partes, reduzindo a necessidade de osteotomia."
+ },
+ {
+  "termo": "Retro-obturação",
+  "def": "Selamento do canal pela extremidade apical, após a apicectomia, em geral com MTA."
+ },
+ {
+  "termo": "Alveolite seca",
+  "def": "Dor intensa dias após uma exodontia, com alvéolo sem coágulo e osso exposto."
+ },
+ {
+  "termo": "Neuropraxia",
+  "def": "Lesão nervosa mais leve: bloqueio temporário por compressão, com recuperação completa."
  }
 ]
