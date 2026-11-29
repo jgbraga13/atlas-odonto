@@ -111,5 +111,19 @@
    "farmacologia"
   ],
   "abnt": "WILSON, W. R. et al. Prevention of viridans group streptococcal infective endocarditis: a scientific statement from the American Heart Association. Circulation, v. 143, n. 20, p. e963-e978, 2021."
+ },
+ {
+  "id": "hupp-2018",
+  "tipo": "livro",
+  "titulo": "Contemporary Oral and Maxillofacial Surgery",
+  "autores": "James R. Hupp, Edward Ellis III, Myron R. Tucker",
+  "edicao": "7. ed.",
+  "editora": "Elsevier",
+  "cidade": "St. Louis",
+  "ano": 2018,
+  "temas": [
+   "cirurgia"
+  ],
+  "abnt": "HUPP, J. R.; ELLIS III, E.; TUCKER, M. R. Contemporary oral and maxillofacial surgery. 7. ed. St. Louis: Elsevier, 2018."
  }
 ]
